@@ -1794,6 +1794,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "공정거래위원회, 3개 성형외과의원의 표시광고법 위반 광고행위 제재",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Qy1DVjdEOGR1ZGFCZkoxSkoxbzIzSGQzUHhXVmpSV1UyMDIxd1o1enRUTWdzT0RRWjNRZ1dGOUFwdUtMOFFkVlZBdHFYQkxLcDlqenMxMzQ2aHVfdm1n?oc=5",
+"press": "뉴스다",
+"date": "2026-07-12",
+"types": []
+},
+{
 "title": "수술 후기인 줄 알았는데…공정위, 성형외과 ‘뒷광고’ 제재",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TDVVWnhlLV9vSGRRQkZPVVEwVnREbjNPOTlQbVJaOF94TFNNRUNOb3doWW5EbFpLUzBTaEstbzcxSWdGSTF1T0ZwcEpnM3RmT0dpN0NB?oc=5",
 "press": "지디넷코리아",
@@ -2273,6 +2280,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "\"AI가짜의사 유튜브 속지 마세요\"…치협, 공익광고 제작",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0UnFEWGUyMmYtYzM2TWhHS2VwZlJtMkdWdG9PNGtYXzQ2NjJ0VjlCN2NMaTBBcks1a2tWdWprclN6VzNqcmNtbS11YjRLbFVsRktkVVRNRVltU3M2Q1l3adIBeEFVX3lxTFB6dTNPcW8tMmNZckRud29YZUtfSkFJWmEzVUw4LUVSQkhVY2RDeC16X3IxelVYMG5UQW1XZDFPOFI1bk5XU0NWa1RBd2hhTk5ULWxHbEJvNk42ajI1VVVNbFNEQWZpMVVHbGtJbHEwODctWDNDbksyZQ?oc=5",
+"press": "뉴시스",
+"date": "2026-01-22",
+"types": []
+},
+{
 "title": "임플란트 29만 원…미심의 광고 ‘버젓이’ 치과 재고발",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6QW9LOGp6ZXRvdzlKSGptU3hCNEpXNl9zMXpockZ4VGVrSEVJSEYtOHNvZnlWb256Z2ZKaGpkWm5WaFRzMGtxTnNDRVhuenhkWWh4NzZibzJKb0g0WndHSk0zVWJ4ckNk?oc=5",
 "press": "치의신보",
@@ -2296,6 +2310,15 @@ window.NEWS_AUTO = [
 "press": "데일리메디",
 "date": "2026-01-09",
 "types": []
+},
+{
+"title": "무면허 의료행위 ‘받는 사람’도 처벌…소개·알선·광고 전면 금지",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwdVdodGtQN1QyOXVjTGwxRlNRZ2c5d3FuNFd5akVIelEtUnhaM0ppdnNwTTNvYjFvZnVITnphMGhVbGdqeUYtRHhqM185Y0VSWU02NGxYOGFWYnhybFNSQmJ1NkcyeFR2NnRFdmUzVQ?oc=5",
+"press": "뉴스더보이스헬스케어",
+"date": "2026-01-05",
+"types": [
+"lure"
+]
 },
 {
 "title": "복지부, 전문병원 7개 신규지정·2개 재지정…내년 118개로↑",
@@ -3115,6 +3138,13 @@ window.NEWS_AUTO = [
 "effect",
 "lure"
 ]
+},
+{
+"title": "의사·한의사 의료광고 논란, 의료소송을 통한 일부 무죄판결과 벌금형 선고의 의미는?",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aLWUtT1JUeVFtT1FZR05aY2FwTE9YcnRLSUtFTTVVRGpVaDhFOWZTcjk5NHVDSWhlTFVldWtMbjE4TFNvd0dNTlh2TXlBN2JRTGxqc0ZibWpiOVZrU29uZ0xTcDVWdDRMUnBqdnJVNVVRMVUwb3pIOERB?oc=5",
+"press": "로이슈",
+"date": "2024-11-20",
+"types": []
 },
 {
 "title": "“수능 끝났으니 예뻐지자” 수험생 유혹하는 성형광고 성행",
@@ -3955,6 +3985,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "내과·부인과 전문병원 한의원?",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13bXpjT2ZNQmJfMGpaZlhmckF3MDl0OTdPc05yR0ZhRFQ5M2xZN05KWUNaWkxuRFBwSEE2MVlINW9Ta1Z3akxmQ0cxSjA5ZEV4RGc?oc=5",
+"press": "MEDI:GATE NEWS",
+"date": "2023-01-14",
+"types": [
+"title"
+]
+},
+{
 "title": "정부, 복잡하고 어려운 병원 간판 규정 바꾼다",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zM25SeVg1NDBRZTdNbW51YUhtLTB0bldNV01oNkt6SFN3NVRrTnp2MkZQaHdZV05QWnplekRPVUx6aldDTkE1V3FOblZFZkZURkdOM29meHlBdzVSYTNkeXgyOEVlWGNXTU5V?oc=5",
 "press": "메디칼업저버",
@@ -4340,6 +4379,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "'#재구매의사 있음 #솔직후기'…SNS 속 뒷광고 1만7천건 적발",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saVpWaFFGbjZ2Yk4xV1FkY1BuTWxVMXhWRFJ6YTJyQnhPNjc3amNkN3F1Z0JYWkRNNmU1ZFhYVjE1NzNwR2NBZXJPZnJIYTFNU29WWVJjZWNTM03SAWBBVV95cUxNVHFpOURaYTVfSkJxQ1ZrQWpXODBsUF9fZXdBRFd4UWhRTWRqWktOQkZHQjItMWN2aUNlN21QNmx0QnlPQjlEYU9qVGZLd0x1YURMMVZnUHB2SWMzbXVzOEU?oc=5",
+"press": "연합뉴스",
+"date": "2022-02-02",
+"types": [
+"effect"
+]
+},
+{
 "title": "'인플루언서 의료광고' 집중단속…\"행정처분·형사고발\"",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15UWRxZkVfbllkMmp0M1dmZlVvS0s5NjYtejFiS1J1Nk9tdm5tS3hIMDdna3l6d1dnVWxzcU43cC1uTXM0V0ZDRmxEaWRZbFk?oc=5",
 "press": "데일리팜",
@@ -4525,6 +4573,15 @@ window.NEWS_AUTO = [
 "press": "의협신문",
 "date": "2021-07-07",
 "types": []
+},
+{
+"title": "스타트업 업계 \"의협 광고심의 권한 확대, 미용의료 성장 저해\"",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbU9OUnFiRWdmSGxVMUdfV1JXZlQyX0NBTFg0T01nWk4xajN1cUliSVo4dEZCSWx4SDVvWGpFbHJhTF9HcE5qV291TWxlU3JzMkxWRDFQSnNfbVHSAWBBVV95cUxNSVNfd1dPTHpTTVdQaDdOU3p0MjNlRUlWTTNvbThUZ0luSWt1UkpCLXUxbUdpUTMybFJmYV9pZ0ZhbjVCQzRIN3VCa1pmLVkycGRCR0ZIZ0dsVjlVQlM1d2k?oc=5",
+"press": "연합뉴스",
+"date": "2021-07-07",
+"types": [
+"title"
+]
 },
 {
 "title": "모니터링 업무 20% 못하면 의료광고심의기구 업무정지?",
@@ -5123,6 +5180,15 @@ window.NEWS_AUTO = [
 "press": "한겨레",
 "date": "2019-10-19",
 "types": []
+},
+{
+"title": "성형수술 전·후 비교 광고 못한다",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92cVdJa0ZoME5TLVh3VGdPc1FrNXNZa2dDN0ZkVUdWdnlBcUtMT09BeVpkZ1UyUzFYUGJ2TXRISDY5Tl81eXBoNHFOQW8xS0prcnYweVUtZ2ZVWVhRRXg0S0FKTG4?oc=5",
+"press": "한겨레",
+"date": "2019-10-19",
+"types": [
+"compare"
+]
 },
 {
 "title": "의료법 위반 온라인 광고 1위는 진료비 할인",
