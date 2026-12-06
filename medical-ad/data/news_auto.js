@@ -2648,6 +2648,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "[왱] 요즘 병원 간판은 왜 비슷하게 생겼을까? (영상)",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNFBTOUtMM0tUN2tEVko4OXYtNXo3Z0t5OE5mRko0RVFWc1FMRXhISE1rc1lGaXVLcndhSUI3NnJTS18tbnZUNnRidDBGRVBlVDJKZkdpSXI?oc=5",
+"press": "국민일보",
+"date": "2025-11-06",
+"types": [
+"title"
+]
+},
+{
 "title": "의료 광고 랜딩페이지,비급여항목,비포앤에프터 등..심의 기준은?",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jakJzZ3lub05LX0xMbkJCcEZPcnp3b3VrVFl6eVNla0xDNHd3MHZhRUpjRm5oNkJaUm83eTJBZEphQVhSZEM3dG5faXRUbk0?oc=5",
 "press": "로톡",
@@ -2873,6 +2882,13 @@ window.NEWS_AUTO = [
 "title": "소비자 10%만 \"의료광고 신뢰\"…대다수 피해 신고 방법 몰라",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hRnZqWDJnVFdoTHIxekZ6aDhfV3dSd01QR1B2Yk9hQ1BoczV2UGpHUGl0ZU5nZVRmU0I0blVZdVJ5MDJFUVA2czFDWFliYWRoaUJtR2xkREt3ZzjSAWBBVV95cUxQbzhaeFdVckFPUW9tcU4xY3JfLUtVUWhRWWNsdDB5bUhpcTExWHA1VDRwQkdvb1RXNnRyQUpDSDVrUEVPSWV0MjNxMWFqZGxfRFFZbC1lQmFQNDRzcEdtX0E?oc=5",
 "press": "연합뉴스",
+"date": "2025-06-01",
+"types": []
+},
+{
+"title": "온라인서 판치는 의료 광고에…의사들마저 “정부가 규제해야”",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FZGFnNGdlM25PZmhmVWdwQmQxcWN5QnZaLXVqYnNLYkZoM0NGNFJXU2ZBV0pMR0tvc0Z1N1RSSWIxYmxhbThMblVDZWRIdUtsb1p4NmNWZG9ZQQ?oc=5",
+"press": "농민신문",
 "date": "2025-06-01",
 "types": []
 },
@@ -3112,6 +3128,15 @@ window.NEWS_AUTO = [
 "date": "2025-04-15",
 "types": [
 "title"
+]
+},
+{
+"title": "식약처, 병·의원·약국 의약품 광고 집중점검…“허위표시 차단”",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fV2FWVmtjaTA4Q3lleTlMZVd1Vm16QTJodHhna0dEZlRzNjJNcVFXVG9vSVJlSk1FYWliMU5LYkRXSXYxazJPUzdjd3ZXT1BrYk13cl9ySl83NFZlNExjVk1zM201UQ?oc=5",
+"press": "푸드투데이",
+"date": "2025-04-14",
+"types": [
+"exag"
 ]
 },
 {
@@ -4015,6 +4040,13 @@ window.NEWS_AUTO = [
 "types": [
 "effect"
 ]
+},
+{
+"title": "복지부·의료계, 불법 의료광고 근절 나선다",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwMHgtWDVteFZRejdwZWpfZEdGMEo4aEwzZU43LWhJa0xsMmxkN2lNOXdwN28zdUFjeGhHRTF1RElWR1BrVjlFd2o5RzctcHlJTXhVbGx5TVA4RzRIcHJNQThpaw?oc=5",
+"press": "보건신문",
+"date": "2023-12-11",
+"types": []
 },
 {
 "title": "병원 이용 후기, 온라인에 자유롭게 게시 가능",
@@ -6226,6 +6258,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "28일부터 의료광고 사전심의제 본격 시행 > 뉴스",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yTGMycWx3LTlYeWE2WGdkWW9JNDVCSGpqYlJhVEUtZ09pTm1HTjRydzFNTWpUMkowLXd4dEVuTEVSXy10UHlLLU5UVU1tdl9tb1hlbEFwcW90cDRSSldISWtXbmttRGV4S3FNT0JFV25BQQ?oc=5",
+"press": "한의신문",
+"date": "2018-09-13",
+"types": [
+"title"
+]
+},
+{
 "title": "'유명 한의원 불법 의료광고'폭로 바른의료硏, \"봐주기 식 일관 '보건소'\"질타",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqc0VndW4yYkVrUGVqRjlsRkFqWmhqYTVrajUxbnpWV0pFdzZkQzlpQTJoTW9xTTFlZC1JZEtSTlNkRlkzWVRTT1cwMmdySnM3bUJfWDlkSTFuQkZZUEdQNFN1Sk1EREd1dHZsQW5R?oc=5",
 "press": "데일리메디팜",
@@ -6466,6 +6507,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4T2huWDJkM1ByeWJCZGZjV0ZBcVB3VURJMEZhbHVhMTJXN0NITjBSdTNlc2lvcnB6TWZ5ck9CanNIOTRWbGpndThmUkh4aHZDTlkwRjJGQlJveG4xcWU3Y0pNQVk1UzlYMjE0?oc=5",
 "press": "메디칼업저버",
 "date": "2018-03-09",
+"types": [
+"title"
+]
+},
+{
+"title": "버스·지하철 내부, 스마트폰 앱 의료광고 사전심의 의무화",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadUhUemU2bFBfcWluQkxwOTFGcV9Kc19SM1N2cExWdjA4M3A3Um5xMG1vMFc4RjB5ajZFQlJ0UDF5NkhEU2c0a012WGhGVVpVcEl2bWx5U01RVkpDVzZheWUyeWxHSHNLVGZEZmZ0bzBOUQ?oc=5",
+"press": "의협신문",
+"date": "2018-02-28",
 "types": [
 "title"
 ]
@@ -7332,6 +7382,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "\"모바일도 사전심의\"…의료광고 규제법 잇단 발의",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9STG1JNzRxbWJfZ2tkU09remVpM3hFVlM3S2k3Zk4xMEdEOTRyN3ltLTN3XzV0VFg2UGJQUVQxUlF2UVp2bnVFTUNISnJpeEU?oc=5",
+"press": "데일리팜",
+"date": "2015-10-15",
+"types": [
+"title"
+]
+},
+{
 "title": "\"초음파 사진 허위광고 한의사 반드시 처벌해야\"",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lVkZYRVZSVDAzc0tHaVJSNjVvY0hHQ0dQdEF6M1BUZVVjejdjenBWY3lNQlllRVBGOGh6UExLdkVHbmtLUFNqTXM1S2lTWDFYcnk4aW9PWlFwNkdiN3VQaEZ2aUpBUEU3VV9TU0ZKQlladw?oc=5",
 "press": "의협신문",
@@ -7729,6 +7788,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "공정위, 거짓·과장 광고 성형외과 13곳에 시정명령",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UmJha1E0cGh2M21DZU5Dek83TVpvZHVKT1VsNW9KSVhuMnFzMDg0NS0zdkFuUU1vSmd0NHdwMFMyWWRzSFFNUDZiakpEb2xoWFJNU043NzQ0c01aRS11bV8wR2FFME9VOTZXLQ?oc=5",
+"press": "라포르시안",
+"date": "2013-12-22",
+"types": [
+"exag"
+]
+},
+{
 "title": "의료광고 \"이것만은 조심해야\"..300여명 북적",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yVzNwempZUWsxRVFGYWhkdU9tckx6YTFfVWMtQ1lGTHdpTWxzN1hPYzJCMnNVcWRTTHVWM3JsaEVTQTQxQkpwVllQcnZGZDI5NVJRVnROamFiOUhvTUcyVVFrMXozSVFtRmwyVEdDc0k?oc=5",
 "press": "의협신문",
@@ -8094,6 +8162,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jbnBvbnAyWFZDOThkSjN5SURSVGxkTDdyT0p3QXljNi1VNFE4Z1lRV0ltd0w0eDZqaDZxM3FNckIyS0RZdGlfWnJXamg3ZFBMb1B6bTNLLU9OOTRqQVJIbG5aZGZsdEhRdWc?oc=5",
 "press": "백세시대",
 "date": "2009-08-07",
+"types": [
+"exag"
+]
+},
+{
+"title": "의협, 거짓·과장광고 한의원 고발",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tQmp5cU9hRndEeXZac3d2cWNpMkg2Y3JQWkJqMVZDbUVXcThKOFQ1NFBJUWVxV0xMcXBpQi1YU1lkY0RuTTNlOXo2MDNpY2pRblkwR2ZqVjAzTFVCMzNHbFMzOW05UEdDbFRn?oc=5",
+"press": "메디컬투데이",
+"date": "2009-06-05",
 "types": [
 "exag"
 ]
