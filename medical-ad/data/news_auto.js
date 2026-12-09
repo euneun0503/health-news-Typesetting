@@ -1,6 +1,22 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "SNS 불법 의료광고 사각지대 해소 총력",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tNzc1TFVGTHRCUTlDeGJvM0ktbElISDJfbTVIbG5iX3hMdC1yWmVCOE5WdjVQZmNUQ21uc2NlX2xQWnphYUdpTFRTekc1dGdQcl95TW51WE9MM3lscUFhaFVrOUFMTkFf?oc=5",
+"press": "치의신보",
+"date": "2026-12-08",
+"types": []
+},
+{
+"title": "성형외과 가짜 후기, 중국 해커가 턴 정보로 4만 원에 '뚝딱'… 잡아도 또 한다",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94SzB3RnEzWjU2ME5nZWIxV3RLNnROcE9BMXlMeG8xSXQzdTdHcmF3eGVhSDFGUnRob2xMUWlFTVJuLUpTMGZxSHBKbmFaVEFxanE1QnNncDgweks4ZXdlLTJUNTlVYVlTbTBIQ2s2SW41d3fSAXNBVV95cUxPeEswd0ZxM1o1NjBOZ2ViMVd0SzZ0TnBPQTF5THhvMUl0M3U3R3Jhd3hlYUgxRlJ0aG9sTFFpRU1Sbi1KUzBmcUhwSm5hWlRBcWpxNUJzZ3A4MHpLOGV3ZS0yVDU5VWFZU20wSENrNkluNXd3?oc=5",
+"press": "한국일보",
+"date": "2026-12-08",
+"types": [
+"effect"
+]
+},
+{
 "title": "의료기기 불법광고, 구매 전 알린다…식약처 규제 강화",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Tc0c0eXZUS3JqRTJIbVRFRTIzUE85OHEwclR0NU9KMllxWjc3OFVzM3BvbU53ZTFCaFYxOEFmOGQ2akpQVGxOc0JiUnlFeHVtQzhBMG44T2c1TWd1Ul91aEVZYzJJVmhnSEJLUXNQd1g?oc=5",
 "press": "신아일보",
@@ -349,6 +365,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "1건 4만원·댓글 100개 50만원···해킹조직과 결탁해 ‘가짜 성형 후기’ 조작한 52명 덜미",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwT2Y0UF82cXV4U2JfcjRHN2FNaHB0SW4wUUQtNS14Rm9LUU03S1hWSWlBMVh4U05paHFwZHRsaERTOHM4eVY0OVh4TklFVjJBQ1p3SWdKRllZUQ?oc=5",
+"press": "경향신문",
+"date": "2026-11-26",
+"types": [
+"effect"
+]
+},
+{
 "title": "\"이 얼굴이 이렇게 됐습니다\"…직접 사진 올리며 쓴 후기, 뒷광고였다[미용의료 플랫폼 민낯](상)",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OZlBEM0ZKYTE3VV9sTURocVRfRDM2djlMRnZ1c2ZwZHlIYXN6cjBkaTZaYzFETmg5U1V4aHIzVGdCTTZ2OWlJSndjQzlDQkQ2MnBMaDhKT2dheGVoVDFsYw?oc=5",
 "press": "아시아경제",
@@ -657,6 +682,13 @@ window.NEWS_AUTO = [
 "title": "政, 랭킹 플랫폼 규제기준 마련...'최저가·최다경험' 의료광고 집중 감시",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LcnBaVnFpb0dlSEUzOFplanBNQy1tMFc1YUxYTWZpamEyVlJiUTRrNzRMNGo4QVhkWFVpczJ3U2JNc3o1WXRYLVRrclMtRjNtbHU4cThUOVZoLUdMaXZaZnhwWExRRnpTalE?oc=5",
 "press": "의학신문",
+"date": "2026-11-05",
+"types": []
+},
+{
+"title": "의료기기 해외직구 등 온라인 위반 광고 156건 적발",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Renl1OHdPemhBZERzQkg1N3RHR0hZRzdhV3JoUzQwdVVNdzMzSXNWa2pTdi14QzdwSlB2X2gzV1pTM3lGU2pOZjN0VGc0MGtrdkthcnlHRFFDc2M4am12SE5qcXg?oc=5",
+"press": "메디포뉴스",
 "date": "2026-11-05",
 "types": []
 },
@@ -1415,6 +1447,15 @@ window.NEWS_AUTO = [
 "press": "치과신문",
 "date": "2026-09-03",
 "types": []
+},
+{
+"title": "‘경영난’ 선한병원, 종합병원 간판 내린다",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PR3hvQUZfT0pVRE5fenZjVkF3Z3dBN2JLVVdKMEUzeU9XeTVMRmRySk5HbWVuZjRLTE5mTFdreUlaOWpTVlNkUVdMSERieW1raUx0dkQwbi02OFh1SGtqSlUwdDk0cmNCVFM4NNIBcEFVX3lxTE9hNkVOcjBzUHRsQzVXbm5NV3hpZ2lIMDMtNkxJU05WRjd1aVdPVlNiSUwzWmNlLXhRMFVlUUNXT0RNNjRaVEZneXNsSFF2d2U5dmxmcVBtTDJWLVcwUWhCSHpRVUNBX1FMcmVUR2VYUjg?oc=5",
+"press": "남도일보",
+"date": "2026-09-01",
+"types": [
+"title"
+]
 },
 {
 "title": "“임플란트 가격 25만원”…SNS 치과 광고, 어디까지 적법한가",
@@ -2265,6 +2306,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "첨단재생의료 거짓·과대광고 무더기 적발…\"소비자 오인 주의\"",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYSmZYOGlXd1gyOHRVcXdxamtGQ1ZvazM3MXhGc1lQRDZDUEdud3lqVjZ2ZEdqVFdCVXUzTzBNM24xVjk4OV9GQUlzb2p0Zk9qdm9NQi1VT0JwTGVsWDNvdmZrTmRpcHZlSGNWTW5GaWnSAXRBVV95cUxOS3hsRWY3M05jY1hvM0ZmRUxZTGM1VnF5cXVQU2oxUHlwSThDcFl2QTBWeGxDUDVrRXFLM3B5cHBJNGllZ2pFdDFIOWd4dTJxTzBtLXozVi1ycl9aR08ySU55Rk1vQ2JkQkE1czc5dGJNRkNRUw?oc=5",
+"press": "청년의사",
+"date": "2026-05-27",
+"types": [
+"exag"
+]
+},
+{
 "title": "“전문의 병원 아니에요?”…규정 어기며 크게 내건 ‘피부과’ 간판에 혼동하는 환자들",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QQnNxRmRoa01iaHp6Tm9DWjJKMG1wTmxOamlVSjVwT2xZTEh1LWI1ajRCeDNncndMMGpNc1BFMV8tdFpRcnZiTHc1S3hMMzUzbE1oZ2dGZDc1cnJ3VUN3WE1FMEdCdjdQWmJUN3pEdw?oc=5",
 "press": "중부일보",
@@ -2676,6 +2726,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "’20년부터 ’23년까지 위법 의료광고 ‘1만666건’ 적발 > 뉴스",
+"url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPeTN0WDNid2E2R3RSclladGlXZ0ZfeVdVLXRoZC13TTQwcjZ1U0M5d1JFbVZscHhSMWE1OHVzNG9qRDlYNDVQZjhRbThaTWZfSEMtU0Q4cXR1anZxbU5oTDA3RGlXODBlUl9rY05QYndLNW5FNXdMY0xWNUlzRFB6QUFhY1RNU19tUDhwdGdRSEtjaWpaMkR4eXYybWJsMXdPNndRQkFPU2VaejdmMVRtOXc0bjJhTzBTd2R0enlQTWFCU0ZZNVVQTV9hQ05RVE4xNEQ0NGNOMENJYWFPMElyNjhyTTlxd2xONHo3aWhGanhWa214ODhtZTRpY3JfaHl0dzVZUGw5bHVTZlU3TFJhdWJlU2dGVk1ReFJQNS05RDdVZ1pC?oc=5",
+"press": "한의신문",
+"date": "2025-11-13",
+"types": []
+},
+{
 "title": "[왱] 요즘 병원 간판은 왜 비슷하게 생겼을까? (영상)",
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNFBTOUtMM0tUN2tEVko4OXYtNXo3Z0t5OE5mRko0RVFWc1FMRXhISE1rc1lGaXVLcndhSUI3NnJTS18tbnZUNnRidDBGRVBlVDJKZkdpSXI?oc=5",
 "press": "국민일보",
@@ -2842,6 +2899,13 @@ window.NEWS_AUTO = [
 "title": "제주보건소, 여름철 피부과·성형외과 온라인 불법 광고 집중 점검",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZTXFpWm02aVhqTlVGa2VaSmt1SzRBRjlWdkd2empRcGgyT1FjMTc4RmtQYnozdXItSkptOGhVMlpnS2RwWHI4emo4VEsxZTY4dGZabDRjRjI0VmpFUVJPYk1RbU16a3ZWVm5hMTRpNA?oc=5",
 "press": "제주도민일보",
+"date": "2025-07-31",
+"types": []
+},
+{
+"title": "제주보건소, 휴가철 노린 불법 미용 의료광고 점검",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRZVItVW1CYmFNa1BzUTJiWGZOcWJacHZkRk1DWHhKVHdLUkZjbnRpbkNyZWVKQm1rM3dTbHVMOGMwc3lVc1Y4NHRGUmw4MXVISU9JbEpELTRRX19tOTRTaV9uWU1Cdw?oc=5",
+"press": "한라일보",
 "date": "2025-07-31",
 "types": []
 },
@@ -3124,6 +3188,16 @@ window.NEWS_AUTO = [
 "date": "2025-05-15",
 "types": [
 "exag"
+]
+},
+{
+"title": "‘최고’, ‘인증’ 광고 여전…경기도, 의료기관 불법광고 집중 단속",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hOWV6YmZ6SWJOVmRLS0NyTDhlczBNTUNSVzIzTnlmVXdwUndDVHloRk1DdDJXT2tjUzFYU0ZzckdyVEFwUGtQazdyMlowV2E4YVdacEE2cGxjcVhlQkFwYS1ibTdvTjN4Q0ZV?oc=5",
+"press": "애드뉴스인천",
+"date": "2025-05-15",
+"types": [
+"exag",
+"title"
 ]
 },
 {
@@ -3819,6 +3893,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "불법 의료광고 366건 적발…\"치료 효과 오인하게 할 우려\"",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0UVlBWVR6OTk5eU42eVprVVBoSDZaaU4yWG1nYVdYZWNhZ0E0YldzOFdqX3plRl9XSUVQWF9jc0NGOEZJMWFYZVBJVnEwRWk5MkVJYncyUVVDc3I3VFN1dU5UeVM3bjBtX3c?oc=5",
+"press": "news.sbs.co.kr",
+"date": "2024-03-11",
+"types": [
+"effect"
+]
+},
+{
 "title": "불법의료광고, 가짜 경험담이 31%로 가장 많아",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvMUgyUUtHTnpzaXZxblJHanJqcjB4ckZQbTd1Qnl2ZC1obVpOTGptQnNrTWE4X2Q1TkFFbGIwS0RPNFExZE4wVVdFUWpNdGZOUVYwZmhn?oc=5",
 "press": "중앙일보",
@@ -4273,6 +4356,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "'우리 병원 시술이 더 싸요' 의료 광고…전면 금지되나?",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSQXJ1YkFGdHlTRVpxaWlmRmdZYmZiY1RxX3pFY2VIcjZESlRoYkJ6UGpJZHVwNG9jczhzQ3ZiNjBzemtQbTZSZDRKcW9KN0JTRnJ6Q29SUUtET3Q2azlWZmkxS2FoSEQ0WHEySldrcVVzZw?oc=5",
+"press": "의협신문",
+"date": "2023-08-16",
+"types": []
+},
+{
 "title": "병원 비급여 진료비 할인 광고 전면 금지 추진",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZNHdvMEJfaVBSSFNTcjVlUUd5N1NIR2RQNXZPRXpsSkZZTlNJZkQ4VWJwRVBPZjEyLVlRcGpnS3htZHlGXzg5c3BwX195Y0g3LVgzYkpFRE45U3BwM0JvSnJGenVlLWNjc0FkaWhyONIBc0FVX3lxTFBLZ2pSdTVPUmpGLUd3UnQ4ZkZhSUw4SFUzRHpUSmFoWE9uaTJPeC12SWliVXdxX29uZkIwUUhHclRuc25xREFHdzdZcW8yQW1kSUhjYVpBalBNZ3Z6d2YzOHB2SlpWd19ic2J1VkQxS3dTb0E?oc=5",
 "press": "청년의사",
@@ -4326,6 +4416,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "복지부에 의료광고 심의 기준 개정 요구권 부여 치협 반대",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CNGw5TWdjUl9VWmdhTXBIWnVya3Y3X25NcC1Tc1MzUUZycXZRWEEzd2pfNnpGWF9WWGRuSDVMQUpjYTN6dExGWVRqakNSWFZhWUhDdExDX3JyZkxhb0hveXBDNWpSeUo2?oc=5",
+"press": "치의신보",
+"date": "2023-05-10",
+"types": [
+"title"
+]
+},
+{
 "title": "“수술 잘됐다” 환자 가족인 척 후기 올린 의사 벌금형",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd0lwaTlSTTNHX19UZ292UUpySmdLLWNnblBhMkh1bXYwazVtSENMeUlwb2tyamtONzJLdV9BQmhFTUk2am5yZzRpXzkwZmN4bEdTMWVyV3RuNlE?oc=5",
 "press": "KBS 뉴스",
@@ -4365,11 +4464,27 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "보험사, 불법 의료광고 2천600건 신고",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45TWNHbVR4bHpTMWdkMnVCSWhDcU1PQ2ZzVlBLQmd2UTVYNm5henJ0YzdIZFBWZEk4ajBJRHA2UnBhYVU1Nnh0WDRyY2ctOVlRX2V4akdubFRMS25VbG5IRnQ2aEdzSWE5?oc=5",
+"press": "매일경제TV",
+"date": "2023-02-03",
+"types": []
+},
+{
 "title": "“역시 광고 같더니” 건당 3만원 병원 홍보댓글, 맘카페의 배신",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HcENNQ2xzT1piUHhCRWRZMmxTMWozSGxYM3B1MU11b0E4bmp6N2tudlhhUTRPUHpTVUxjXzh0UXVsMzFBNGFBYzF3alkwQnNadFhncg?oc=5",
 "press": "헤럴드경제",
 "date": "2023-01-25",
 "types": []
+},
+{
+"title": "개원가 간판에 의료기관 정보 표시 가능해질듯",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01TEVoVlpKLWMyS2kwbzlWRTljNllCcndOR3FZUmlMR0R4a3cyMzhyWmpKaG44WU44R1pDR0pNNHdyOXN1MDZmS0U4b1ZodXNqWXVYc3FzaTFMM19pT3hjZGxVTUdVd0hsUzVTb0R2bjF5cTRhYnI0?oc=5",
+"press": "메디칼타임즈",
+"date": "2023-01-20",
+"types": [
+"title"
+]
 },
 {
 "title": "[기획] 치과 간판보다 ‘의료법 제42조’ 뜯어고쳐야",
@@ -4653,6 +4768,15 @@ window.NEWS_AUTO = [
 "date": "2022-06-23",
 "types": [
 "lure"
+]
+},
+{
+"title": "제주서 무면허, 거짓 광고 불법의료행위 적발",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ienpFUkJOUUxBWUV5dGJES3d6VFh4eGk5RmxFMkF1VF9xZE9GVjViVUE2NzUwR1o0NDdxZE9jSTRzZ2RfRlpCZDBRU2pzX3F4clU3UjBDVFZ2QQ?oc=5",
+"press": "경향신문",
+"date": "2022-06-23",
+"types": [
+"exag"
 ]
 },
 {
@@ -5187,6 +5311,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "모든 인터넷 의료광고 사전심의 될까?",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rbFNiSDlCQlpoYWtsNU1qN2Zxb3l4ZmJsOTFKbXM4LU1xS3c4ZUlGcnBXY3otYXVxUmdXNUVKWHd4UEJ5SXBRQUJYMmVfR0FaMnJBUHh5NTdEWjNGTk5xdHRxNExOQQ?oc=5",
+"press": "치과신문",
+"date": "2020-11-23",
+"types": [
+"title"
+]
+},
+{
 "title": "불법의료광고 상습게재 10개치과 검찰 고발",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43MEtoMWRFSXh0Z3AwQVE2WGp3QjBNSmJwb3Y5TkNPWUEzQnhxczJnSDF3VzBhT0ozVTVVQTh5V0ltM2ZhZWV4cjFSUXNsVkowN3dQM0pBVzh0aVhJelA5dnp0bGMteE5l?oc=5",
 "press": "치의신보",
@@ -5376,6 +5509,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "서울시 병· 의원 과대광고 특별단속",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90WXYyQjhFcTBLbHZhVkF2akZVU2NFWVVIVVppekhJcTNFUUpFVG5RbFN5UTlGUU43Q3AySEttRFpzeURRd1R4OUVXcmkwWTNXSG5qMGl5dXduTDYwMlQtNER5d1RNdw?oc=5",
+"press": "의약뉴스",
+"date": "2020-08-16",
+"types": [
+"exag"
+]
+},
+{
 "title": "이번엔 병원 뒷광고 논란…‘의료법 위반’ 법적 처벌 받을까",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUGN4X3RaZElFZlJfWUNHMVlZVUNUYUw0ODJCcFhCVF9Henk0cG5meHVuTjJoTlkzRDAtSTREZ1dnQ3RQb3NMb3RaOGQzYW0yTUM4RmJrTHFOWFNLOUpXV2c1dXF3dw?oc=5",
 "press": "일요신문",
@@ -5556,6 +5698,15 @@ window.NEWS_AUTO = [
 "press": "MEDI:GATE NEWS",
 "date": "2020-05-19",
 "types": []
+},
+{
+"title": "의협 ‘불법 환자유인 앱’ 주의 당부…광고행위 지속시 의료법 위반",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAweGhac3RpMGxEWGUzdkpneFZ4ZlM2UmhJX0NGX1JwSHdCVGdHT0lpcWE3UmotVVBrRm5OTmpMZkN0NDFjSU5kbzBiMEZvZVZyQ0Q0VFVLVGRXNm01bFhCS0EyYnlrdDg?oc=5",
+"press": "medicalworldnews.co.kr",
+"date": "2020-05-14",
+"types": [
+"lure"
+]
 },
 {
 "title": "'아' 다르고 '어' 다른 의료광고 소송의 모든 것",
@@ -5828,6 +5979,13 @@ window.NEWS_AUTO = [
 "title": "\"인스타그램 의료광고 주의\"…의료법 위반 광고 의심 비율 '톱'",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YemhjS29CVWExYmo3YkVJMW9BU2N3eEdXQVdPd2JzNGdKZ2dOR3JhcXJGS1VWcDh2T0pKZmpEakRRT0sxUHp6d0tCQjJ3eVVYby1NYkg0c1dQYldtSVpmaU96Ulg?oc=5",
 "press": "데이터뉴스",
+"date": "2019-09-24",
+"types": []
+},
+{
+"title": "[소비자기획]유튜브 포함 SNS 이용 의료법 위반 광고 800건 넘어…소비자 피해 우려",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2aUozbzhSS09UZVg5SV82Mlh2YlFWZ1ZyUXFVWWRoLVhmbG1qWmgxeDJBdmo1MnB0cUpZNmhlREpNQ1FmamtWcjlkM2FjVFJ5aWxiTFJZcGloSGdlZC12TzY2TVZjQU1m?oc=5",
+"press": "소비자경제",
 "date": "2019-09-24",
 "types": []
 },
@@ -6261,6 +6419,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "서울시, '삭센다' 불법 판매·광고한 병·의원 24곳 수사",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzYVlIMkh2NzBlLXM3emM5OW9wQjNpTjZFZGphV3hBUTZZU0tZclV1aWtPR05JWlU3amNDYWNjWnJvZmtMUmZEc0NvazVPLVRvdy1qVzhLZTJwN280TWZ3REVFR3FabEFVWDhnbGdPZzA?oc=5",
+"press": "미디어재단 TBS",
+"date": "2018-11-16",
+"types": []
+},
+{
 "title": "“페이스북·인스타그램·유튜브 등 SNS 상 게재되는 의료광고도 사전심의 받아야”",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LNGxnMmNMckZiYmZ5SjdRUE9oLWtrVWJFZ2c2N3RZbW9VeHA5a1pUbVU2NFcyVVdubTFqQ0M5MEphVVViM3poRk8wQjZ4N1lWV3c?oc=5",
 "press": "MEDI:GATE NEWS",
@@ -6385,6 +6550,15 @@ window.NEWS_AUTO = [
 "title": "의료광고 사전심의제 부활, 유의할 점은?",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jc0hUeFF6U1dSeGVBRnV5ckpETnhQX2RCM1VMV1hHMG1vXzdSUWhfY1JZNUh4eFIxQ2w2dzdwZzJHcUVvNThvdEIxTGZYQ3RYUkpvd2NVa1dKbS1qd0dNSWc0TQ?oc=5",
 "press": "치의신보",
+"date": "2018-08-01",
+"types": [
+"title"
+]
+},
+{
+"title": "'암병원' 간판 두고 지방 종합병원-보건소 '갈등'",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vT0Y2bkxYN3NvZU9zSWp1TU5feXVlSVlNa1dhQXFUUVhvNG55MWFKbmp3azVmNTdlQ3QzaFJjX0pna0tzQXlpWG9pVlZnS2owamZFZnhpSGpOcmVjVkt3QzhhcGxXcW9DSjF1MHd6TnVRd3c?oc=5",
+"press": "메디칼타임즈",
 "date": "2018-08-01",
 "types": [
 "title"
@@ -6901,6 +7075,15 @@ window.NEWS_AUTO = [
 "press": "한국일보",
 "date": "2017-08-08",
 "types": []
+},
+{
+"title": "거짓.과장 광고 의료기관 적발",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jZ0ZiRmowSkVWVThuaS1sVlY3NzgyeGljVURtVS1ON1pPWmlXdDk1emt4bEMwdkJpR3FraXo5N0lZOGRLQXlsczhvd3hwcmxiSW1scmlQczBsbjgwelFSWURpTzVCRGhrb2ZkOXNIS1U?oc=5",
+"press": "메디코파마",
+"date": "2017-08-08",
+"types": [
+"exag"
+]
 },
 {
 "title": "특허받은 성형외과 시술법? 사실은 허위광고",
@@ -7475,6 +7658,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "중소병원 간판주의보, '센터' 명칭 사용 의료법 위반 소지",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyMXZRU21PcGZyRW9rSGRTbXFQWk9GRGFkQ095bTVZUjVhY1R0Y3lZVUhocE05UmR3YnFLbEN1ZnVRSnpjWlVabk1EYnRpeS1NVkFkdXBvOTB3M05jUGZrN0pkZmxoUTl6alBkZW1rWlNhMnc?oc=5",
+"press": "메디칼타임즈",
+"date": "2015-10-30",
+"types": [
+"title"
+]
+},
+{
 "title": "종합병원 미만 의료기관 ‘센터’ 명칭 사용 불가",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wT3hZN09PSEM0Y3dxLUtNSTJWYmJ4YWVvVHNzX2syMDJWVmQtYzl0NExqNEx6QXRRYTlxZDdoa0NmS0tWNEZYdnQ0LUhDRmhiVkc3eTlnNHl4YklQRzVJYjlfS2cxdHVqWjdmZUp30gFyQVVfeXFMUFBFUWZKR1lsT1ZHakN1YlBLYzc3MVNUSGdWU2o2b2sxQmRGdzNKaFo0VWhKXzFlZzg2c2RZT2Z5enh2dExrSGxQalplaVdVUG5tZXZLUW1yQ1dEdXJoV0tZdTVKaURJTzdySHZuWlMxaVVn?oc=5",
 "press": "청년의사",
@@ -7516,6 +7708,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "성형광고 급증, 불법의료광고 단속은?",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHaHI0b2FSdHZOYTlUME5DMWtiLU0ySGpzTUtHMWRYeDh1SjFsamVYR0t1TGJpWXh3OFFZdDU0S0gxWk9JSUlkdW9FT3pEWndkSDMzaHhLZ19teXZDeFZVQTBUSl85NEVVQU9OT1RsdlrSAXRBVV95cUxOa1BBTUU4d3lZYXJSZXl2NmViSDdIWWN0NFlRRzZZaVg0c1FrUVQ4bjR4dHh0VzU5WGpfNkhnSjQwQmF6VG9WVnQ1YS1uNWN4Y0pJUmhXSm16WXVOT1Q3OEJTV0dGNmJTbTY0WXpWRjNKNzVqVQ?oc=5",
+"press": "메디팜뉴스",
+"date": "2015-09-10",
+"types": []
 },
 {
 "title": "[판결][단독] '무료 스케일링' 광고로 손님 유치는 의료법 위반",
