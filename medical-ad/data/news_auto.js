@@ -1,6 +1,15 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "플랫폼 이벤트는 심의 밖이라 괜찮다? 11월 기사로 본 병원 점검 5가지",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9taVlLU1JqVlpIZ0xNUjg5T3VaZU55N0JMbUZMUGdiUG14OTB6OUdTaE5xY2lXZm5oYl95TDFBRnBKeXNudGs1d3h2TWgwM2M?oc=5",
+"press": "아이보스",
+"date": "2026-12-11",
+"types": [
+"title"
+]
+},
+{
 "title": "경찰, '저가 임플란트' 광고로 환자 알선·정보 거래 의혹 치과 등 200여 곳 입건",
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96akJNTWdFdlBOcC1wX180VmJGcng2aDZ4S1oxalVNY1lxQ1V3Y2lSamRIaFJFcmk0Rk82alZJazNlRk14dUlfM2FMWkRzM1p3YXJaVk1Ec0NsamxGVVZlY2dPQWtfMm41d3ZuM3RLSWdWWkU?oc=5",
 "press": "스페셜타임스",
@@ -15,6 +24,15 @@ window.NEWS_AUTO = [
 "press": "바이오북미디어",
 "date": "2026-12-10",
 "types": []
+},
+{
+"title": "전 개설자 허위·과장 광고…인수 의사 과징금 3000만원 취소",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01anE2Y25HWDBBZHBLYW5pbWRzekxWRDcyOXp2MGRxZUlidmh1QXNkdy1oZHdLTHp1b0tUTjRBWUJqcnl1MVNBa2pkcDBkUVNPRHBRM042Q3hMdGRjSEREeG41SjRDa0FTU0E?oc=5",
+"press": "의학신문",
+"date": "2026-12-10",
+"types": [
+"exag"
+]
 },
 {
 "title": "회원 53% “덤핑치과·불법광고 해결” 최우선",
@@ -80,6 +98,15 @@ window.NEWS_AUTO = [
 "press": "아시아경제",
 "date": "2026-12-09",
 "types": []
+},
+{
+"title": "'저가 임플란트' 광고로 환자 모집해 치과 알선…경찰, 전국 200여곳 수사",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CUTJRSEM3c0dDZUFIcDR1SVpKUjVka0tRRTFvNlFjUnI1SjJ6RXo3TUtncUt5eVhpdVNrUEpwc1UweHlUOFNwa0I3b2pHZnFfVlZtNWptTHMzQlA2YzN1VXFxaXpaNFQyeU50bQ?oc=5",
+"press": "폴리스TV",
+"date": "2026-12-09",
+"types": [
+"lure"
+]
 },
 {
 "title": "SNS 불법 의료광고 사각지대 해소 총력",
@@ -2823,6 +2850,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "AI로 의사 사칭…의료계 \"SNS 의료광고, 제도적 제재 시급\"",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZcWZKeFZsMUxvZHVodmRlWTEwaS15eXZTUl92SWNDNzkyOEFMbjB2cTRhWXRxZkYxSTJLb2Q0VEFoLWlDcUo3SU5XTVBUQUtfR2xGR0ZLRkMxc2x0ZlRoTjJ5eUIyVzRyc1Nz?oc=5",
+"press": "메디파나뉴스",
+"date": "2025-11-07",
+"types": []
+},
+{
 "title": "[왱] 요즘 병원 간판은 왜 비슷하게 생겼을까? (영상)",
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNFBTOUtMM0tUN2tEVko4OXYtNXo3Z0t5OE5mRko0RVFWc1FMRXhISE1rc1lGaXVLcndhSUI3NnJTS18tbnZUNnRidDBGRVBlVDJKZkdpSXI?oc=5",
 "press": "국민일보",
@@ -4533,6 +4567,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "[칼럼] 가짜후기 논란, 의료정보도 예외 아니다",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40TjhZSUc1NkhyV1dybTRWa3RPUVRvZnlHck1LY3drU2lDTnVwNm5mRG04dzY1Y18yRnBpUnNDVHN3Vy14ZEh5TWdqeFZ1RS1lcG5DQV9nV0FRemg4bXVIVk5GaWhiUDBvTEdTTQ?oc=5",
+"press": "팜뉴스",
+"date": "2023-04-07",
+"types": [
+"effect"
+]
+},
+{
 "title": "쌍꺼풀 어느 병원이 더 싸지? 비급여 진료비 온라인 광고 풀리나",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KZndqM0hQWkx2SV9mcHR1T1R0d2xXMURZWkRGYWFidEs4b0cyeEQ2M1NESDcza3Vuemh3WTlZYzZ4bzZfWng2NS05VmZyUWhqNEE?oc=5",
 "press": "MEDI:GATE NEWS",
@@ -5537,6 +5580,13 @@ window.NEWS_AUTO = [
 "title": "이종성 의원, 복지부 불법 의료광고 적발만 하고 '방치' 지적",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11TUZmVng0WFJCVmczV2ZaS1FxNnNiWDdQSjNqNldBYzVvMkFUeDhpY09NcU8tOHNjd3dUUC1sazAyS2dBcHZ6ckItdkN0ZHNRa1Y5OHlLcTRHMHlueWpKbjBDcmltQ3N5SUZ5WA?oc=5",
 "press": "약사공론",
+"date": "2020-09-18",
+"types": []
+},
+{
+"title": "의료법 위반 광고모니터링 3864건 중 처벌 348건… 10% 채 안 돼",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50dTZRcnF0R1g3aUEtemtKejJNNHpCSXdQWFQ2N2pUT1d2cmZWWEJtZ1dtOTQzRXlISkZ2QVVteEx4aXNtcEY4OW5rT3pnQUJoa3hWby13WVB4VFpVS0ZCSHFzcw?oc=5",
+"press": "쿠키뉴스",
 "date": "2020-09-18",
 "types": []
 },
@@ -7118,6 +7168,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "과도한 가격할인 등 불법광고 의료기관 318개소 적발",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EMHRXR1pmRE0wMHVyY1hKNGFySFJrVjdKX3Y4bWZUYU5PaFJPS3NWMldvcFlPOTIwcWJsMWVYME5mNXRoSndtWWNRckhOTF9IWmpOVEVnYm00T3Z3ekJXQkhsU3ZWT0w2S2NRM3k2amfSAXRBVV95cUxOX1FnYVBxTWJDSnV6NFR1QzRSb3RzdnRQdlVCQkFUdVItdnVoRTNFZFFqOS1SVFFJX205VGg4akNWMEEtMGw4T3NWLWtDWE0yb1BoUVE2OFRIMzcxSGRwc2thYlQySkEyVkVmNjlaT0tXYUpGMg?oc=5",
+"press": "청년의사",
+"date": "2017-08-09",
+"types": [
+"lure"
+]
+},
+{
 "title": "환자유인,거짓·과장광고 의료기관 318곳 적발",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGMUVUQjBlWFByU0lMT2FPSGNVdXZpY0F2cDRnNnRUVm45bzJHMUJQakE1VGlkVzJCemJGYUZkc3FlSHM5b25VZWI4dFVuSnpRRzdyWGQ3Yk9fLUVrMGR3cHQzNEQ3eGJpa0dIZWN0TWNMdw?oc=5",
 "press": "의협신문",
@@ -8650,6 +8709,15 @@ window.NEWS_AUTO = [
 "title": "부작용 축소하는 의료광고, 금지대상 포함 추진",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oS0Z6SlJVVXRXX3Y3clZlWGNFUWI3T0Vwc3E1ZlFIcUpvY3B0dGoySlZ0a25oU0VoeDJ6bUVPcC1Eb2R0SWFycy0xSFJjZloxUllLeHJrU0MzWGxkYTNSWVd0RzI4Rmpi?oc=5",
 "press": "메디파나뉴스",
+"date": "2010-12-28",
+"types": [
+"safety"
+]
+},
+{
+"title": "의료광고에 부작용 정보누락 하면 강력 규제",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIeUdMRUZBZmpiR3VRd2Q0VmdaUWxvMFc4S2l0X1I1VWxmWGNtd0FHcnY4WWJGTWZsbnNmV2RYbngyY3kzYWpET0dfNFZ5RENYVFNkZjA1T0djSFU3Vmc4YWp3WFE3QQ?oc=5",
+"press": "메디포뉴스",
 "date": "2010-12-28",
 "types": [
 "safety"
