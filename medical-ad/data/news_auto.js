@@ -1,6 +1,42 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "시험 부정행위·성형외과 후기 조작 적발…경찰 76명 특별포상",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zNV9fbm4xYU51VXU5Zlh6Q3RTTldHeFFlYkVNdnl2NHFKeFBuNThnWmM3NGdOZG9kLUh5RWhxMFpNaGlYa1MyZG5QeUFWYlpkVjczY2JaNl8zajR0b3IybtIBeEFVX3lxTE5DYTZJaEZoSEkzREx5UVpTZ1l4TllCeDVwLV9mZ1ZKZEpSUHF3aVFqa0VUbzZBYTE2VEtoSlZnUHdZeENneUtUMzRZRUd4elFlWTFtaW9ySlJQSDhMYzJEbmRPUEhVeHp0OEwteDFzYWxMUzVic2JFVg?oc=5",
+"press": "뉴시스",
+"date": "2026-12-14",
+"types": [
+"effect"
+]
+},
+{
+"title": "시험 부정·성형외과 후기 조작 적발 경찰관 등 76명 특별포상",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwVHdHbldDbk1UNFd2V3l3c0M0MGVBRlNmak81ejFycl9hUjB2dlNlVW4xSVlyUWRJU0FhTEJkZ1VQY1cyT01ralE0d1E5YlZiNVN4WWstSVp1TmtxNlkwckRTQXVnQnU4aXZV?oc=5",
+"press": "폴리스TV",
+"date": "2026-12-14",
+"types": [
+"effect"
+]
+},
+{
+"title": "시험 부정행위·성형외과 후기 조작 적발…경찰 76명에 2.2억 포상",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QQjFXazJRS3BZXzM4LXFqbWN0ZW5JbWNDbnY4a2FHeXVyNEIweU9pbWtaR05aWVVJS3MtdEczb3A4UmNEcHdUODJrWmN5VEhCdS16R3JGdUZIVGUta0VBTlNUT1NaWjFVNlk40gFwQVVfeXFMTzJwX1lYanZfNVlUd2ZodXhoTWFQUDFTUUtWZnlvNm4tUmhoTldNcTlVMkJQNEY1T2tXbWh5RmJwb1pxd0ZuQU82V3dhSGFjdEx0Q3hlM1ExNFdNWkxpaDEzSWRfa3dDaTE2clNYdDJvbg?oc=5",
+"press": "머니투데이",
+"date": "2026-12-14",
+"types": [
+"effect"
+]
+},
+{
+"title": "시험 부정·성형외과 후기 조작 적발 경찰관 76명 특별포상",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MOWg0ajVfS3IyWXprbkhuQzVQTzYtcTRKYmVJbGFBNndIZHVwNm5PU01MdVFpWEZwUUxiOXJxaDNvSFJ0NUI2ekRBUHVNc3B0WEE5Sm1LTFlTSnFIR21RODJpVl9FREpIbEhJTml4QQ?oc=5",
+"press": "전남일보|진일보",
+"date": "2026-12-14",
+"types": [
+"effect"
+]
+},
+{
 "title": "플랫폼 이벤트는 심의 밖이라 괜찮다? 11월 기사로 본 병원 점검 5가지",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9taVlLU1JqVlpIZ0xNUjg5T3VaZU55N0JMbUZMUGdiUG14OTB6OUdTaE5xY2lXZm5oYl95TDFBRnBKeXNudGs1d3h2TWgwM2M?oc=5",
 "press": "아이보스",
@@ -40,6 +76,13 @@ window.NEWS_AUTO = [
 "types": [
 "exag"
 ]
+},
+{
+"title": "불법 임플란트 광고·환자정보 거래 의혹... 경찰, 광고대행업체·치과 200곳 수사",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6bGVyOHlpX3oxeF9hdHpCazBfLWhvODJ2NUlZRElxSjBvQXdRXy1CeVVhN09hZWpSVngweGxQNFl6dEV2MlBRczlCeGJMNmM1b1FsRk1xQVdVcTdudDdiZ0NmRTBVT2EzSFh6Y0xR?oc=5",
+"press": "덴탈아카이브",
+"date": "2026-12-10",
+"types": []
 },
 {
 "title": "회원 53% “덤핑치과·불법광고 해결” 최우선",
@@ -2501,6 +2544,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "제주, 피부과·성형외과 불법 의료광고 집중 단속",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NX1FtSzEwcm05Q282QWx6SUdCNzdLYWxTODNiVGw3NG5PWlJicWZRaVJYdlllTDJQTi1FVlpNaEtIODVRMDBta19TWGxOaHp1M25uWWlPNU9EY25odnBfQjZRYw?oc=5",
+"press": "데일리메디",
+"date": "2026-05-19",
+"types": []
+},
+{
 "title": "[치협 총회] AI 생성형 불법광고 척결 및 자율징계권 확보 촉구",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XMDAteTZFOG15c3doV1AyRktsUW9sdmN6b3FIQkZkTEdTR2F0dHFNdGhZRWZCbTV4czl2Z09nR0NGOE5CV0ljUzM1VldRbFpfX0V0WFpMNW5OT0xNbjBVVnZwWjFmZw?oc=5",
 "press": "치과신문",
@@ -2696,6 +2746,13 @@ window.NEWS_AUTO = [
 "title": "\"AI가짜의사 유튜브 속지 마세요\"…치협, 공익광고 제작",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0UnFEWGUyMmYtYzM2TWhHS2VwZlJtMkdWdG9PNGtYXzQ2NjJ0VjlCN2NMaTBBcks1a2tWdWprclN6VzNqcmNtbS11YjRLbFVsRktkVVRNRVltU3M2Q1l3adIBeEFVX3lxTFB6dTNPcW8tMmNZckRud29YZUtfSkFJWmEzVUw4LUVSQkhVY2RDeC16X3IxelVYMG5UQW1XZDFPOFI1bk5XU0NWa1RBd2hhTk5ULWxHbEJvNk42ajI1VVVNbFNEQWZpMVVHbGtJbHEwODctWDNDbksyZQ?oc=5",
 "press": "뉴시스",
+"date": "2026-01-22",
+"types": []
+},
+{
+"title": "치협, 유튜브·지하철 공익광고…덤핑 치과 경고",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZYXY4aG41blFTOVhKR0pfZzZ5UVIxN3dPbTM0YkEzdmNjWnk0emRXc0c3cnJyX2VoYzRsUGM1NUlqdC10MkdKWGlPeFlpT0Z5OWpxdXlsZU9Ub0xDdkZBclNFY2QtMWpi?oc=5",
+"press": "데일리메디",
 "date": "2026-01-22",
 "types": []
 },
@@ -3066,6 +3123,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "의사들이 꼭 알아야할 SNS 광고법률",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0REpBa2tZd25jRjJVQ2kzTEs4bHllRENqcUFIdjBWWC1PbHVOa2xHVFpMR21BbkxLSVdBTzlhMTJRLXBzSnA2ZWVhYWEya1U1OWpJcnExeFdmcW5oYWd2Y2F3WHdxWjdPYjN5Q0lLMklYc3M?oc=5",
+"press": "메디칼타임즈",
+"date": "2025-08-18",
+"types": []
+},
+{
 "title": "병원 영수증 리뷰는 불법 의료광고에 해당할까?",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyamFoU2h2alg2d05QOWFsQ2lub1ZvQzByYXZrZlBNVzJkRG9yWnpWZ09pOHpUYnhJSFZxRW9MNnJRdEpoSWx4dVlVQnozZw?oc=5",
 "press": "로톡",
@@ -3102,6 +3166,15 @@ window.NEWS_AUTO = [
 "date": "2025-07-14",
 "types": [
 "lure"
+]
+},
+{
+"title": "사전 심의 없이 SNS에 '모발이식' 광고한 성형외과 원장…법원 \"경고처분 정당\"",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OeW9lYnBrNV8xbDUwVXo1dE80MmRRSkc0NDdtRFlhSXRiVXdvbWQzZlhkY3pqZXkwYTcwM1Z3Q2h4d1c1UjUybVduQ3ZhTnVTR3otdDF3?oc=5",
+"press": "MEDI:GATE NEWS",
+"date": "2025-07-11",
+"types": [
+"title"
 ]
 },
 {
@@ -5495,6 +5568,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "유튜브 의료광고에서 가장 중요한 포인트는 '이것'",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYUJhWUxpTmJGaXdSaVFBZkFTZWxxdmhBZU5nVWlBQ25SQ3FmMWduRmhBNW51cGg0OUt4M29CSWlicEJmemVfcFJGX0Q4MXhTRmptVnQ2MjhMc1BhZWFpUmMyYmZ0WlBDLVh5Y045c1hCUQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2021-05-03",
+"types": []
+},
+{
 "title": "치협, 불법 의료광고 행위 5개 치과 추가 고발",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVYXlzRHNEVGpKWVFucXZ2Y1dvSDRJdGwwdjNlUGhEVDFGUGNTUHRsVG5ReXdzYkVkdGFVcVl2cHB5dVZERllNX1JIcEpTSi1vQnNIWHJ4bjEteVZlYmV5Sw?oc=5",
 "press": "치과신문",
@@ -7324,6 +7404,16 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "보건복지부 환자유인,거짓·과장광고 의료기관 318곳 적발",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91M3FvbXpoQ2dxRnFQei14LS14YVRBdHV3eUk5MGpqQUpFVXlPdkJrdE1zZDVFZmRwMGVOeXd6S3RMbHVFVG9nRXM2SjF6RTBkbEE5alo4VWZhWXVTU1JSdHZhNDlwUDk0c2JwVjdyYw?oc=5",
+"press": "헬스미디어뉴스",
+"date": "2017-08-09",
+"types": [
+"exag",
+"lure"
+]
+},
+{
 "title": "환자유인,거짓·과장광고 의료기관 318곳 적발",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGMUVUQjBlWFByU0lMT2FPSGNVdXZpY0F2cDRnNnRUVm45bzJHMUJQakE1VGlkVzJCemJGYUZkc3FlSHM5b25VZWI4dFVuSnpRRzdyWGQ3Yk9fLUVrMGR3cHQzNEQ3eGJpa0dIZWN0TWNMdw?oc=5",
 "press": "의협신문",
@@ -8294,6 +8384,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "미용성형의원간판, 10개중 9개는 '법위반’",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmQ2tvWExCYlFuMHVjMkUxclBwODFTbzJ5d05EUDg2VkNRdERVWDNYTkpEZDYzeXBXNlFnV2tYT3FFa1hIbXdWdlVDd0t3WEtjMExZZnNqNGplaWs0eWtiMm9EYzVqbjA?oc=5",
+"press": "헬스코리아뉴스",
+"date": "2014-12-02",
+"types": [
+"title"
+]
+},
+{
 "title": "소비자 3명 중 1명은 성형외과 허위과대 광고에 속아",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jZ2xHY2pJRjA0ck4tS2g1a2tNNlpvbXg0d1lLVzdlNVIwZ2d6cHc3OENWN3FOQ0FDVW5JbmZVcWd2Rzl6NFdReFNKZVVNMkMxZFZRb1BWLVdDX1RTZFVtWkRLRTI5UWFhS3Vxakxn0gFyQVVfeXFMT0N6UXdlSF9hbmJIcWQ0aGlsTWMwNlVfRzdXQXRpZ2RRbVpFb3doYWF1Umh0c2N4VFVOWldBVTcxWWdLT1NTbEpaVFpjOGxSUVZUZF95VGdrS0xIYW02dEp3bEl6U1VJbnpoeWlYVFdVZ1NB?oc=5",
 "press": "가치소비뉴스 컨슈머와이드",
@@ -8841,6 +8940,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "'전문' 의료광고 규제책 미비 \"법 개정 시급\"",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kYnF2OEZqa1ZBU21JOTJjUm5xQXBpXzZET0VzT3lRdDhDcDVkWTdFVkVPdXpvZlhYb1oxNFJPQ2dsLURkSl8zY0xkZFZ4b1I1ZEk5NThfMDlCcEsycWxwQjNkcGRRZ2pYZFk4Qm5YUVFXbnBvTFlz?oc=5",
+"press": "메디칼타임즈",
+"date": "2011-10-22",
+"types": []
+},
+{
 "title": "위험수위 넘은 불법 의료광고···최근 3년간 66건 적발",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jUUJmM2hzNEk0bGtJNGU1ay1RSXZkSmJRUFRmZ0JvMmlObVVUMGQtSUVFMERXeFlDbWEzSmZtMmhDZVVOd2pVZENoOWJsdy1FSEVEaUQyNHRWb2VIWDMxVjdUTk1qek5naGtERA?oc=5",
 "press": "메디컬투데이",
@@ -9098,6 +9204,13 @@ window.NEWS_AUTO = [
 "types": [
 "exag"
 ]
+},
+{
+"title": "의료광고와 헌법재판소 판결",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5cTBDakZLclMxZXFEaUdMeC01NVRscFVxeHUteFdnbTFsSHd2OXlWeGhRV2tVSEJyRGZ0aFVUVWxXSGFRU3hJM2wtQXpBYUgtRGpKYzZ6QXQ5R0tnaFBMMkRDZy1ySFl4dHhuMm1KNUY?oc=5",
+"press": "메디칼타임즈",
+"date": "2006-06-19",
+"types": []
 },
 {
 "title": "의료광고 허용, 무엇을 준비해야하나?",
