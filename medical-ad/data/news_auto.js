@@ -1,6 +1,15 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "자극적인 성형 광고, 심의 전 이미지 보니 ‘완전 딴판’",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4Tjd0MGRINTN1VnVOZ3lPdkRzNUpRSVlkb05lZDJtVEZFQmVhcU9MVVVabl9TZzVoUjVtZG9taFJMZVNMSTctWFFZQjZ1Y3hpdlVVWA?oc=5",
+"press": "JTBC",
+"date": "2026-12-15",
+"types": [
+"title"
+]
+},
+{
 "title": "시험 부정행위·성형외과 후기 조작 적발…경찰 76명 특별포상",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zNV9fbm4xYU51VXU5Zlh6Q3RTTldHeFFlYkVNdnl2NHFKeFBuNThnWmM3NGdOZG9kLUh5RWhxMFpNaGlYa1MyZG5QeUFWYlpkVjczY2JaNl8zajR0b3IybtIBeEFVX3lxTE5DYTZJaEZoSEkzREx5UVpTZ1l4TllCeDVwLV9mZ1ZKZEpSUHF3aVFqa0VUbzZBYTE2VEtoSlZnUHdZeENneUtUMzRZRUd4elFlWTFtaW9ySlJQSDhMYzJEbmRPUEhVeHp0OEwteDFzYWxMUzVic2JFVg?oc=5",
 "press": "뉴시스",
@@ -539,6 +548,13 @@ window.NEWS_AUTO = [
 "types": [
 "effect"
 ]
+},
+{
+"title": "의사인 척 제품 추천하던 AI ‘가짜 전문가’ 광고 내일부터 금지, 위반 땐 영업정지",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOMFV2Z29oOFNqNXJMUmVJbnc4djFtWkFPRzVoZjl4VE1JeXlFUE5wREo5TnVjckxtR1doV2F2QW5PUk5tUEl5V1FGaWk0RklxSmxZWA?oc=5",
+"press": "JTBC",
+"date": "2026-11-26",
+"types": []
 },
 {
 "title": "\"이 얼굴이 이렇게 됐습니다\"…직접 사진 올리며 쓴 후기, 뒷광고였다[미용의료 플랫폼 민낯](상)",
@@ -2257,6 +2273,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "한의협, AI 가짜 한의사 광고 적발…전국 네트워크로 대응 강화 > 뉴스",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxamtfSEJvVzdMZl9OTllJUFpkTGI3Wm9oT3pXaWNKdF9ZTVE3OGpiNW5LOEhBY0RTZVhjSERyVzlNejJtVnRKZHRvTlY2Rm1RWnNrZTg5YTQ1aW1RSVZmUDg1c0JVeGZaX2JjRUNPcF9KZw?oc=5",
+"press": "한의신문",
+"date": "2026-06-22",
+"types": []
+},
+{
 "title": "한의원 병원 플레이스 블로그 마케팅 광고 대행사 업체",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2M0E4LWMyNUFhUTlYN3FYX19ZVG5hdTVaaG1LZWtFazlSLTBHWVJzZVlvRkJ1TGR1eUVOWFkzQVV3ZFJfNUZPcElFd2RuMEdj?oc=5",
 "press": "아이보스",
@@ -2288,6 +2311,15 @@ window.NEWS_AUTO = [
 "date": "2026-06-16",
 "types": [
 "effect"
+]
+},
+{
+"title": "전문의 아닌데 'OO 피부과'? 앞으론 이런 간판 못 걸게 한다는데…",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVXJMemZBa1Rfa0wzd21xQjNPX2N6bGVyT28xVm5PanI4bERfZ2cxMW5qUEhvd0UxcnBNR1lkM0VONHU1RTljakxPU2toaXJ4d0s4VERhRkRLM0czRm1tZFJYQVlTMjBfU0ROVWZR0gFzQVVfeXFMUEUxX3l0a1d4MnNVSWF1NjlmanFoaXB6QV9xb0tSb2ptNUN3YjVPS2FZTWJPZVRuLXczMnVybkdvZjJzd0Q4bDdTWkF3LVhXZU9FalBTUjNnbG9UQ0U1TnNERmFmeVJhTnNDS3NVVW5pWWp2UQ?oc=5",
+"press": "한국일보",
+"date": "2026-06-16",
+"types": [
+"title"
 ]
 },
 {
@@ -2515,6 +2547,15 @@ window.NEWS_AUTO = [
 "title": "첨단재생의료 거짓·과대광고 무더기 적발…\"소비자 오인 주의\"",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYSmZYOGlXd1gyOHRVcXdxamtGQ1ZvazM3MXhGc1lQRDZDUEdud3lqVjZ2ZEdqVFdCVXUzTzBNM24xVjk4OV9GQUlzb2p0Zk9qdm9NQi1VT0JwTGVsWDNvdmZrTmRpcHZlSGNWTW5GaWnSAXRBVV95cUxOS3hsRWY3M05jY1hvM0ZmRUxZTGM1VnF5cXVQU2oxUHlwSThDcFl2QTBWeGxDUDVrRXFLM3B5cHBJNGllZ2pFdDFIOWd4dTJxTzBtLXozVi1ycl9aR08ySU55Rk1vQ2JkQkE1czc5dGJNRkNRUw?oc=5",
 "press": "청년의사",
+"date": "2026-05-27",
+"types": [
+"exag"
+]
+},
+{
+"title": "지난해 재생의료 거짓·과대 온라인 광고 246건 적발",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nX1RCNmhTQWxxLTd1VTVPXzFJT0pSaHBFZG5kVXJXTEVqUXdSYVVEV1BIUG5Eb2pzbnBtTjd0b09HUmVxMnUwQVR2Qk9QQXZhT1lzY29aVGg1VGwtRVJoVWhoRlloRlBKWGc?oc=5",
+"press": "동양뉴스",
 "date": "2026-05-27",
 "types": [
 "exag"
@@ -3114,6 +3155,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "“비급여 진료비 표시 광고 금지 입법화 촉구” 치과계 한 목소리",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmdmV4d2xyY2R0SWJKMmVGZU5PUUo4Tk5lRmlEbDRBdmVJRU1ZcDlfQTYwa0J5VkRpNzc2aGpFV2w3eE1yZ3JEOWk2SURMODhRUlJidWVUeVBTakxBZjB6RlVsZUNZdjFSWVNz?oc=5",
+"press": "dentalkoo.com",
+"date": "2025-09-17",
+"types": []
+},
+{
 "title": "\"환자 오면 인센티브\" 불법 알선, 한의사·병원 직원들 벌금형",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0bHdIZ0h5N084Qk9BVmhfcXkzODYxLVA5YUNKb2lrM0ZPVHZLeERrQVZfaTVkQ3BpN0hKREt0Y0E5QzRCNlpDTFlYMjB4QWRrRHU2OXdaSW9rbHJoMXZoUNIBeEFVX3lxTE50cGNrVFM5TzFLdHV3MjRwNDJKN2o4TEZFeDhtUmVjTGZnNTZBOVM3bmh5Nms4dC1aSDVKSjBpZ0szcjZ5Q0tWNEFNX3dJbkFVaXRqa3h5dkdIdUY4Z29wWDd6RzhkOHQxZlZBSHVLak83bi1jaHZ6Qw?oc=5",
 "press": "뉴시스",
@@ -3262,6 +3310,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhdUpMSXZoRFZCdUJOQjVSLURZM0pONFBnZ2Jud1IxUnFzZDg4VXhvemI3cjU3Tmp3ZlpyOF91NEQ0V213S0hXYWdPSFZxLWxQU3Vzc19OcDgwYmE0RkhocnhfTlE4eXNuSk5qZTVjRXU?oc=5",
 "press": "인천투데이",
 "date": "2025-05-30",
+"types": [
+"lure"
+]
+},
+{
+"title": "병원과 광고대행사의 수수료 계약과 의료법의 관계",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zaEYwcTlVcDdjWUVOV0pCaG5Eby02Tk5wbENfU3lDS1VoWW5HU3F5WGV1UEZrTGlDOGtWRXN5aGJzZXdxUmdHaXd3aw?oc=5",
+"press": "브런치",
+"date": "2025-05-26",
 "types": [
 "lure"
 ]
@@ -3895,6 +3952,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ycUM5OFZYQWN4dTdVSGUtUlZEZG9lUXgzZHJTMVViZl9kVWhybndzWHBUenNQQTlnUzdpMVdNaUViRW9yNlI2ZWhGWjltUGc?oc=5",
 "press": "로톡",
 "date": "2024-10-03",
+"types": [
+"title"
+]
+},
+{
+"title": "대한피부과학회 “피부과 불법 간판·전문의 사칭···진료과목 표시제 ‘원흉’”",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QRjJ4blJlZ05uUS11SG1Ra2JLamUwYnBSZ0xyNU5TZTlOdnpvQWlfYnlmWV9tLWFSZGxSQVlkTzltbGF3N0NvcEtvdFpPV3NtYVhsLXFhR3l0UjBEeUJNMEN5bXl2bXMxN29EMw?oc=5",
+"press": "리얼뉴스",
+"date": "2024-10-02",
 "types": [
 "title"
 ]
@@ -4764,6 +4830,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "의협, 허위·과장 의료광고 감시 강화",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ldUpmYnZicWg3SGxTNzlKOGY5UkpZVlFpaDNWREtKLXVSMTNiUi1oTGR0cDc4aGRBZUhJVEZCbFFHai1TUjEzWUlWTVBwR3Z3czRwTmlTTFVmVGctaHFsNjg1U1d4X3BfdjROZUZnbw?oc=5",
+"press": "메디칼타임즈",
+"date": "2023-03-29",
+"types": [
+"exag"
+]
+},
+{
 "title": "쌍꺼풀 어느 병원이 더 싸지? 비급여 진료비 온라인 광고 풀리나",
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KZndqM0hQWkx2SV9mcHR1T1R0d2xXMURZWkRGYWFidEs4b0cyeEQ2M1NESDcza3Vuemh3WTlZYzZ4bzZfWng2NS05VmZyUWhqNEE?oc=5",
 "press": "MEDI:GATE NEWS",
@@ -4904,6 +4979,13 @@ window.NEWS_AUTO = [
 "title": "르애드카누, 매년 변화하는 의료광고법에 대한 내부 교육 프로그램 강화",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RNE9zUU5XbmFVT01BbzlZcU9IZnZlTHZzZXpONkh0LXBWMVM2a01TcTlVVFJtRnF5am1xRXlUbE9SQnZNVzVJczdsV1dPal81OGNQS2JFd3FDZENLVnI0NHZBby1rdEIwS2d5ZWxEWFp6QdIBdkFVX3lxTE5WLWMwZk44RjFMOHpvNFhFdWhVZ1E2WDVhNVFoS1Z1Y1B2T280WFh4QVlHXzlmUGVteVVXVmlZMEgtblZSN184c0oxSW5DMURUcVh3R1RpV1lEM01BOF9QOFF2WHhaQ3gzdXZvbmU5LWFqaG5XRXc?oc=5",
 "press": "메디소비자뉴스",
+"date": "2022-10-25",
+"types": []
+},
+{
+"title": "\"여드름약 밤 9시까지 배달 가능\" 도넘은 비대면진료 플랫폼 의료광고, 법으로 규제한다",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EckxsU3F5YTBSc19yVXU1NDFXWHlyMkEtaURzcU9VQlNkTndHNFJNWXNqTnhwZExoZC1oMW9MSEF0YXdBRi1CZ2Q0eThDMmxUbWc?oc=5",
+"press": "MEDI:GATE NEWS",
 "date": "2022-10-25",
 "types": []
 },
@@ -7112,6 +7194,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "민간 주도 의료광고 심의로 불법 사전 방지",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1NzhjZzBkRUc2VDBhNXpUV2NPTV94S1FQVFFvUXJya2NEeHdPME5tT21VT0hzdVNCaFY3cWR6dExrVEJkMVlWaFlaWFBPMzYxOW9pbTVIb1cyejIwc0JaZ01DN0JsOU9GM2k5WFdHMjA?oc=5",
+"press": "헬스포커스뉴스",
+"date": "2018-05-29",
+"types": [
+"title"
+]
+},
+{
 "title": "페북ㆍ인스타 등 SNS 불법 의료광고, 미리 걸러낸다",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVbmx1NU1FNjlBQ1U1dUI1ellMSlBfaURDSDJpcWRHTlRmMW84bDlNNEF3dTVpdzVHc2xOcm9famJuQS1Ic3EzeURUaWlyWUpsTEtSbGt3?oc=5",
 "press": "중앙일보",
@@ -7949,6 +8040,13 @@ window.NEWS_AUTO = [
 "types": [
 "effect"
 ]
+},
+{
+"title": "비의료인 의료광고 금지 “합헌”",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIS2NJb29pem9yTEhNQ0lHWkRYR245enp4V05DTTZ6RXE4R3JKcVluS0NGR3FVVU1WRFpURXh3WWRzbWhHSFpWaDlGN2pJb2FSbmJ5a0hzeUZyYzh0TmNqOXhlZmVTVUk?oc=5",
+"press": "치의신보",
+"date": "2016-10-06",
+"types": []
 },
 {
 "title": "비의료인 의료광고 금지한 의료법 '합헌'",
@@ -8875,6 +8973,15 @@ window.NEWS_AUTO = [
 "title": "‘전문병원’ 표현 남발 정부 단속 나선다",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CMGRKLUNUMS1OZDY1Mk9OTjJMS3VSeXM5STFDQ1lBckU1SkhUVTg1Zk1ETklRS2NlSmZLTjlRUUFGLS1Eb1RZS3NFZ29NUy02NGlKTFlFcVpoVk9yc1NnWThJZF85RkV2?oc=5",
 "press": "의학신문",
+"date": "2012-04-05",
+"types": [
+"title"
+]
+},
+{
+"title": "[뉴스 쇼 A타임]보건복지부, 전문병원 사칭 집중 단속",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zTTk0bm5naldXSVhuSV9qRTRIOUlpek1VSGRETkVwOWg5MDFCS0pIOThDN09pVWJJWWhGYTRHUHU5R1BpOXY1Mnd3YTY3UEtfb1F3R3ZmWDZHRm5ZSVFJZdIBYEFVX3lxTE1zTTk0bm5naldXSVhuSV9qRTRIOUlpek1VSGRETkVwOWg5MDFCS0pIOThDN09pVWJJWWhGYTRHUHU5R1BpOXY1Mnd3YTY3UEtfb1F3R3ZmWDZHRm5ZSVFJZQ?oc=5",
+"press": "채널A",
 "date": "2012-04-05",
 "types": [
 "title"
