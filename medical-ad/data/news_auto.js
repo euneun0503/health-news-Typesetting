@@ -1,12 +1,28 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "병원 AI 검색, 근거는 홈페이지입니다: 진료 과목 7개 답변 420개로 본 홈페이지 안·밖에서 할 일과 의료광고 주의점",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMdnNnWU9PV08xLXlzNHVseXFqWmhCYWdhVVRsUWd2MC1pdmgtRkRuR0g2eVBaVmI2SnY3NThSSWhLbGh2ZWxIbkQ4bmZFS2o1T0lhVlVXNTF4ajQ2Nnh0YWZEaU9mSHZVejZfbERB?oc=5",
+"press": "오픈애즈",
+"date": "2026-12-16",
+"types": []
+},
+{
 "title": "자극적인 성형 광고, 심의 전 이미지 보니 ‘완전 딴판’",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4Tjd0MGRINTN1VnVOZ3lPdkRzNUpRSVlkb05lZDJtVEZFQmVhcU9MVVVabl9TZzVoUjVtZG9taFJMZVNMSTctWFFZQjZ1Y3hpdlVVWA?oc=5",
 "press": "JTBC",
 "date": "2026-12-15",
 "types": [
 "title"
+]
+},
+{
+"title": "병·의원 언론홍보와 의료광고법… “과장 표현 피하고 객관적 정보 전달해야 포털 뉴스 안착”",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fcnV0WEN3dEs2M2FMZks0YnRRUVdrNF9rSy1oOHZXQ1F5TEdfZzVOUlQ2OThtaC0zMzFJS29rRDN4a0pTY2g1cEd1Zm9aa2c?oc=5",
+"press": "이뉴스코리아",
+"date": "2026-12-15",
+"types": [
+"exag"
 ]
 },
 {
@@ -751,6 +767,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "유튜브에 넘쳐나는 ‘AI 가짜 의사’ 광고, 27일부터 전면 금지",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZnVqZGxaUFJGSnl2MG9zWFp2WUlDX2FTcGZ4ZkRPcjZ3aVN1dWoxNkFkZHBhWnlYV1ppeHFXa0Z0NlZxMHBGQUdubFJhOWRKZFhOb2ZVUDBKQXJtR2RFNHA2UlBJb3RGV2V5WGswb3ZYdHBESy05SVhBTHZfcWprcWp5d1FqbWVYOVNJMEh0bw?oc=5",
+"press": "조선일보",
+"date": "2026-11-16",
+"types": []
 },
 {
 "title": "의료기관 실손의보 허위·과장광고 금지 과잉치료 차단 기대",
@@ -3074,6 +3097,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "화장품이면서 의료 효과 있는 것처럼?…가짜광고 확 늘었다",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yX29kdTNkNG9uMTIxRHRXczFuZlN5VGRZSjlRNUY4cHZFUjZKSmhBTTFmZzFPQnVNM01DZ2NyQk9jZ2cwMlh0YXVhd2JYcHBlUmtDNA?oc=5",
+"press": "매일경제",
+"date": "2025-10-21",
+"types": [
+"effect"
+]
+},
+{
 "title": "[덴탈MBA] 환자 속이는 AI 광고, 치과는 속수무책인가",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ycUZDWmVLQzhGTGdkc3FNNFR6Y2tiOWtiaGJGQjkyOENiWUlwRHVZYVpaNVJEX0VtamxSeFdobzZtZVBMZURnVGJlV0FjSDd6QmMxWHdRREgybGhnRUY3b01fbWZnb1J6dks4OHV6elc?oc=5",
 "press": "덴탈아리랑",
@@ -4637,6 +4669,16 @@ window.NEWS_AUTO = [
 "date": "2023-12-07",
 "types": [
 "effect"
+]
+},
+{
+"title": "\"수능 끝, 예쁨 시작\"…'수험표 할인' 허위·과장 성형 광고, 의료법 개정해 강력 처벌해야",
+"url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQclIyWkV2VmJaYkJTaWQzeFVlSC1FdlVSZlhMdXkzSl8xYlBKZW0yY1FnbWFVUUdDVDRmQ0NUbmJ6c2tNWGtKTzZzOElBLUU5SjJFWFdSVy1HR1hySEdFVVJLcXJmU2pMMnNvSDUtMWEySGJ3emtxT0ZGRkRkOW5BYldDNVR6emxlcUkzVC1QZXBaS2ZPb2ozek5HbmVNU0MyQTlldmd5a080dUNIVm1RaE1NN0lubk1kbndVY1hHV3dYUk5PalM5S2tieWhsS2pkNGp0bExoOXF2Uk9nNWZCeGdfeVNGSXZ5X3gwbTRLek1ENjc4TERxRlVYVUZMNndMcUhfYi0zNmQ4SGJQcDU3THQ1bUdjeEd1?oc=5",
+"press": "데일리안",
+"date": "2023-11-28",
+"types": [
+"exag",
+"lure"
 ]
 },
 {
@@ -6601,6 +6643,15 @@ window.NEWS_AUTO = [
 "date": "2019-07-12",
 "types": [
 "exag"
+]
+},
+{
+"title": "\"의사가 쓴 책 광고에 병원정보 노출하려면 심의 받아야\"",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtSHNyTGVGY2swZlJIQ083U1NPQ2RDVmt4Q29kVE9ac1NjX2M3NlJ2cGxwd1RYbHB0VUUwblZzWUkwSEM0UWhfNXVGbkF5dUh5aDQ4OGlnVnQ1VGpHc19wUkw3S3JEX1lrUkhCNnB5alZfdw?oc=5",
+"press": "메디칼타임즈",
+"date": "2019-07-02",
+"types": [
+"title"
 ]
 },
 {
