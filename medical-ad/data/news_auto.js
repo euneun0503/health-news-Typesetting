@@ -8,6 +8,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "환자 알선 저가 불법광고 업체·치과 200여 곳 수사",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rb1o0aUpsQ3pUczNiNFVtYzE2ckswWWhNU25IX1pfRWVQTEJZeEl3aFFrTENhMnk0c1JtMjJEX202VGJobXN1NjhIbFZLVXhHd0ZuSzVHNUR1aWsxVm9EUzk2Z0ZERkVq?oc=5",
+"press": "치의신보",
+"date": "2026-12-16",
+"types": [
+"lure"
+]
+},
+{
 "title": "자극적인 성형 광고, 심의 전 이미지 보니 ‘완전 딴판’",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4Tjd0MGRINTN1VnVOZ3lPdkRzNUpRSVlkb05lZDJtVEZFQmVhcU9MVVVabl9TZzVoUjVtZG9taFJMZVNMSTctWFFZQjZ1Y3hpdlVVWA?oc=5",
 "press": "JTBC",
@@ -235,6 +244,15 @@ window.NEWS_AUTO = [
 "title": "이재명 대통령, 성형 후기 조작·AI 가짜 의사 광고에 경고",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iZ3M0cUZTWUhmS2JFbkFXV2w4TExHWUx5bzlhQnJ2NTZvN29fVXVkeEpfdjRic2pMR292T3A2RGhKYmFHbWxOclBCV0lGS2JFTGJ6MVE3WW90VjUtQTJNcnM2aFliR1lVX3NVY180SVI?oc=5",
 "press": "서드앵글",
+"date": "2026-11-29",
+"types": [
+"effect"
+]
+},
+{
+"title": "李 대통령, 성형 후기 조작한 병원장 등에 \"기가 막혀…엄정 대응\"",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzYVRURmlQcXNsRlZBSFNhVmgzenFXUjVRVnZaOElHenFFbG5HY3N2eHM3WHBYTk5RektFeUNwRG54eFVKVnhQWlB3QTU1Q2gxRXc?oc=5",
+"press": "MEDI:GATE NEWS",
 "date": "2026-11-29",
 "types": [
 "effect"
@@ -1921,6 +1939,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "에이비·디에이·뷰성형외과 ′기만광고′ 적발… 가짜 후기로 소비자 우롱",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lTkZPcVJWSUlETkRJdUVsSWhLdnNDYm9GV3dpZjlBaV9XWlBoUEVlc19RbnZXalpOMzIwTVFIY2ZtUUMzd0lKSENhWkFJa2VHd1o2Sng1UmNDcDR0SlZwS01SS2ZNOXlNWFJvYnRIVWRpS1ZMakE?oc=5",
+"press": "일요주간",
+"date": "2026-07-14",
+"types": [
+"effect"
+]
+},
+{
 "title": "성형외과 ‘뒷광고’ 3곳 무더기 적발…공정위 시정명령",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWGhzc3QzQ2FNYW1Bb3AzQkUwMzNQcFRPRmxNbWVub0VkMDhYYmVzclhVOXl0OGhPa1dpeDZLMEFSX183RXlFMGJHUUp3NGJVdmI3SGFBQmprRFZUcE9raWUtM2NGUms?oc=5",
 "press": "medicalworldnews.co.kr",
@@ -3024,6 +3051,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "NECA, ‘위법의심 의료광고 모니터링 시범사업’ 추진 현황 발표",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qX19wQ25neGU5WWk5ZzdSX3hVcXRGZmQ1eWg0MENyV2lsNjBFc3FIdDRKSTFGV3VTU24tb2l2LVVEdXE4M0FBT3ZxZEM3dXRGVGRmRVhNLTdzSE9jNWRMRWJKUU9nZEU4dmloZm9GTQ?oc=5",
+"press": "뉴스더보이스헬스케어",
+"date": "2025-11-13",
+"types": []
+},
+{
 "title": "AI로 의사 사칭…의료계 \"SNS 의료광고, 제도적 제재 시급\"",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZcWZKeFZsMUxvZHVodmRlWTEwaS15eXZTUl92SWNDNzkyOEFMbjB2cTRhWXRxZkYxSTJLb2Q0VEFoLWlDcUo3SU5XTVBUQUtfR2xGR0ZLRkMxc2x0ZlRoTjJ5eUIyVzRyc1Nz?oc=5",
 "press": "메디파나뉴스",
@@ -3559,6 +3593,15 @@ window.NEWS_AUTO = [
 "press": "OhmyNews",
 "date": "2025-05-15",
 "types": []
+},
+{
+"title": "과장 의료광고…경기도 병·의원 7곳 적발",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BTXBzUEpTMHE3X1BUckh4Z3hnWVdvcG9ZcGxFMXRoeV9mUTJLcnpIaXNoSWFzRldNREttbENEUkJYZDd5NjM5dTJLdnhqWUY2NGJfak9lNzdBTXBJNUhaUm9EdEXSAWhBVV95cUxQYmQySEJhd0VmVW80anZMRXBDTk9ldDkzd2VrLXo0Yl8wN2NJUm14bU56dnlPZ0RHc1lWQ1JUNjVxQmk4MjVXM2FPbDM3QUZlYVFhaGRpVnptaUJDR2VPbEVfcTFkX2JyWA?oc=5",
+"press": "경인방송 뉴스",
+"date": "2025-05-15",
+"types": [
+"exag"
+]
 },
 {
 "title": "생성형 AI콘텐츠로 안과 병원 광고하는 시대 (ft. 눈깔괴물) - 자유게시판 - 커뮤니티",
@@ -7505,6 +7548,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "의료광고 심의료 2억5천만원에서 100만원으로 ‘뚝’",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZbmNUbE4tajRMM1pNb2M2OGhrUFdlSnBKeGxPSkVXMFRFQTQ4d1RIMERLTlNDWWxGOVlMRVoxYjItNl80QUlmVjhpejFpcG5sT0JwNUdtR2gzYWdnSnlnckVFSXlRUQ?oc=5",
+"press": "치과신문",
+"date": "2017-08-31",
+"types": [
+"title"
+]
+},
+{
 "title": "허위 과대광고 '의료기기 떴다방' 35곳 적발",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zQV9RTThGMDE0YTRQa3hGYTNFYmxidkZMekVJV0dKVUYyb1ZfaG9TWHJHLVcyS2Q2dFFid1JGR3BWaE5oTDRqb3dkaUNsUE1yTGJMcm5Kd3ZJd1JHVXdZR01kdEY5a3c1aUREX0dZRdIBc0FVX3lxTFBCM0Z6ZEVmdjJMcVFYUF9BMmU2ZGxCdkRxSXhsaVFDUHdwRHpXYWZEVWVIUDc0cnl5V0Rwd1IwYzdyV2s1TnhxOFBpRGxEbXVXRUxfb0dHZHNSbDNhM25PVDlXcEZpcUdGNzU0bFBYYlo2akE?oc=5",
 "press": "청년의사",
@@ -8295,6 +8347,16 @@ window.NEWS_AUTO = [
 "date": "2015-12-23",
 "types": [
 "title"
+]
+},
+{
+"title": "사진 조작·거짓 후기도…‘성형 성수기’ 과장 광고 주의",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1ZnVLY19MSUctR2RURjVzUHNqUGpNbm1QX0VSOE1ac284RmlqMVlwZzYzMjlWa29wb3NHRlBjN2hnbTZnTmF4bVFkQ29yaFJlZE1yOA?oc=5",
+"press": "JTBC",
+"date": "2015-12-14",
+"types": [
+"effect",
+"exag"
 ]
 },
 {
