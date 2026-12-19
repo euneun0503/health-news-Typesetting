@@ -1,6 +1,20 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "광고대행업체가 ‘임플란트 지원금’ 상담모집 후 치과 연결…법원, \"의료광고 아냐\"",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14dmpqeXRnLUkzdHJLZzExU0ZvWHNvVWhkSzVidFNjYmw4VUdHNk1GeUgxR0hUcms1cVQwdjZVYUdDcm1oa1JNeWt2VWhMQzkxWWZGTUpwZw?oc=5",
+"press": "MEDI:GATE NEWS",
+"date": "2026-12-18",
+"types": []
+},
+{
+"title": "저수가덤핑치과 위험성 관련 지하철역 광고 확대",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mbU1nMl8wdnhCLVZseWpRNHNfQTNkUWxYc2dqc29VNlk1R2gzSDJYaTdmRktqSDJ4RDVrTEFLeE5pWEJPdnZwSVNGTllObTlZUFZUbEhZOEFuVjRFTV82ZA?oc=5",
+"press": "치과신문",
+"date": "2026-12-18",
+"types": []
+},
+{
 "title": "7억 원대 불법 의료광고 각각 벌금 250만 원",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RT1htQnZSY201al9aelM4YXp0blBNbkhQY1h6dDk1RE9BNFNyU3pJRU9tTmlhamVjcnZHS1V6V2U5QUc2c3ZacnNIUHJUUDlkWWFWY1N4UWZ2TVQyb3Y1RnV3cUN3azBa?oc=5",
 "press": "치의신보",
@@ -198,6 +212,13 @@ window.NEWS_AUTO = [
 "types": [
 "lure"
 ]
+},
+{
+"title": "불법 ‘임플란트’ 광고에 환자 정보 제공까지…치과·광고대행사 200여곳 수사 · 사건 전말은?",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53Z1k4akRMSUl4VFI1MUtLNEVVWVVFOXpoS2pRTnNrbzdZMzdaUWZ6a0pzTTY4dS1JNXdQTjh0MEFrUHZwcE5qSk11OEl4dUVhQmoxRTcySHhIQ0VE?oc=5",
+"press": "서플 뉴스",
+"date": "2026-12-09",
+"types": []
 },
 {
 "title": "SNS 불법 의료광고 사각지대 해소 총력",
@@ -3065,6 +3086,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "보건의료연구원, 위법의심 의료광고 모니터링 시범사업 추진 현황 발표",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQ1p3MG5BZ2Nkd3ZLRDdGOGliY0RnRmNZdTMtTlowd0h6cjJpSHQtM3ZDcVl2YzBXeHU2Zk9XWXlWNURZeFpTMWMweUk4YWxsZU82SldkQ0l6eGdDMUZuRWx3?oc=5",
+"press": "메디포뉴스",
+"date": "2025-11-13",
+"types": []
+},
+{
 "title": "AI로 의사 사칭…의료계 \"SNS 의료광고, 제도적 제재 시급\"",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZcWZKeFZsMUxvZHVodmRlWTEwaS15eXZTUl92SWNDNzkyOEFMbjB2cTRhWXRxZkYxSTJLb2Q0VEFoLWlDcUo3SU5XTVBUQUtfR2xGR0ZLRkMxc2x0ZlRoTjJ5eUIyVzRyc1Nz?oc=5",
 "press": "메디파나뉴스",
@@ -5496,6 +5524,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "한국알콘, ‘백내장, 시력 노화엔 안과 먼저’ 새 광고 반영",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUclNpUUYtNDNia0d5Q3NtTW9MVUVvc2VpeExBN0NyM25iZjhDeGY5NmljRThXWHYwQ3NDZllXaF84ekpfNzh5bHVXYnp0Ymc1dU45a3JGNnVhQTRMOTBlblY4RXdMZlJla2c?oc=5",
+"press": "의학신문",
+"date": "2022-01-28",
+"types": []
+},
+{
 "title": "'인플루언서 의료광고' 집중단속…\"행정처분·형사고발\"",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15UWRxZkVfbllkMmp0M1dmZlVvS0s5NjYtejFiS1J1Nk9tdm5tS3hIMDdna3l6d1dnVWxzcU43cC1uTXM0V0ZDRmxEaWRZbFk?oc=5",
 "press": "데일리팜",
@@ -5605,6 +5640,13 @@ window.NEWS_AUTO = [
 "title": "환자단체연합회 \"연예인 등 유명인 의료광고 출연 반대\"",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHRGpsYW9iWDktb3JMWktPbU5hZHF3dGlzcE90ZnZ2OGhTd2g2dU1qYlJmNml1cWpCUi1uZmtJNHpfeG80RUR1RHlPbjlvVEE?oc=5",
 "press": "MEDI:GATE NEWS",
+"date": "2021-12-02",
+"types": []
+},
+{
+"title": "“연예인 의료광고의 막대한 광고비 결국 환자와 국민 몫”",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GZE5zQ3ZPRVhHOWN3bFFDVmdtMEZ0MEM3ejFHbFN1NUVad0NyUklxOTNqci1jZnFabDBfaGV6T0VHZU93MUl5ZF95X2dNMDRhcjRnZHNWUlU1dlJDdVJ0Z3lOSWtoTzdianViblBIQ1DSAXRBVV95cUxOVWlNeWFFT0lfUDBYSmNQLXhsMEFMSkY1MWFBcU02WVdYUGIteUZHdlRqa3JXSzBMZnZsd0g4UkE2TncwRmpVMVN5dTNycHlqVTd6TWtqd2pkenUzcjZ2NXRHb0p6Ml93T1J4ZTlaT2ppUzZCZQ?oc=5",
+"press": "청년의사",
 "date": "2021-12-02",
 "types": []
 },
@@ -9438,6 +9480,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "의료광고법 藥인가, 毒인가",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTNoV0JkdXh4OW5NbEZTVnd4cElkelFhbUlNTGVpczBycGZoc0w2UDQydlhSZG9maHhleUpNRXhVLVg1VnZNM3JoTkRINDc4T2NQOEs4b2Qzck9HYU9kZ0N4a3hHZm5BMGs3YmFacDlpY0dTeno5OU9HZFZGZFBad2h5ZlZlc0dpRU1OdkVvbE16dk1sRVNwZ3RlUF9xSWM5MkFkUHZMRUNfX0NmMjVPQ3l6ZW94VzRDU2pJdm9CMEh5WWd4?oc=5",
+"press": "후생신보",
+"date": "2007-04-16",
+"types": []
 },
 {
 "title": "의료광고 사전심의 시행",
