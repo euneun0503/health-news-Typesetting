@@ -15,6 +15,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "보건복지부-시민사회단체, 디지털 헬스케어 정책방향, 불법 의료광고 모니터링 추진현황 등 논의",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcTEya1Nlb2FTcHZxTldCTGp3RVc3MWxIa2h5aXBJV29NUG5YYkcyaUMtTFZpZjc1T1VaMWFfck51RXpKSUhpVDUtZHBLTVluejZ5TE9KZlJGSVZDMGVfRHRmaDFuN3JMeTNaeVNVZXF1ZWd3OHlwazcwa2NjWUQ0dmlXNmVIdFhxelk4Tg?oc=5",
+"press": "서울Pn",
+"date": "2026-12-18",
+"types": []
+},
+{
 "title": "7억 원대 불법 의료광고 각각 벌금 250만 원",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RT1htQnZSY201al9aelM4YXp0blBNbkhQY1h6dDk1RE9BNFNyU3pJRU9tTmlhamVjcnZHS1V6V2U5QUc2c3ZacnNIUHJUUDlkWWFWY1N4UWZ2TVQyb3Y1RnV3cUN3azBa?oc=5",
 "press": "치의신보",
@@ -2640,6 +2647,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "재생의료 거짓 과대광고 246건 적발…“불법 광고에 대한 모니터링 지속 추진”",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01WFpxYUg1R0tHb3g1UDNLaHNSc1RrNFBmRk9RSGQycTRMNnppR0tvUEVubE5ZMUFNaUpYY0RjYjNkcDVvVm1oR2VsN0FqUUNFTUJxeEtn?oc=5",
+"press": "헤럴드경제",
+"date": "2026-05-27",
+"types": [
+"exag"
+]
+},
+{
 "title": "“전문의 병원 아니에요?”…규정 어기며 크게 내건 ‘피부과’ 간판에 혼동하는 환자들",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QQnNxRmRoa01iaHp6Tm9DWjJKMG1wTmxOamlVSjVwT2xZTEh1LWI1ajRCeDNncndMMGpNc1BFMV8tdFpRcnZiTHc1S3hMMzUzbE1oZ2dGZDc1cnJ3VUN3WE1FMEdCdjdQWmJUN3pEdw?oc=5",
 "press": "중부일보",
@@ -3056,6 +3072,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "병원 한 곳만 '255회' 위반…불법의료광고 관리 체계 구멍",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VMlhVR19CVFV2bFZQaUc2dS1oMXFsNFBJd1BXUks3amtLN2pSTHJ6NWw1bDFwOUw4b0IyOTJxdHh5Zmx2TFRkbk9GZUd3WXljWDFBeFI1a3FNSjV1RG1lY2pWcFhrOGJTd2x2V0dFVU9VQQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2025-11-25",
+"types": []
+},
+{
 "title": "[단독] 남인순 AI의사가 사춘기 여드름 처방…가짜 의료 광고 100여건 첫 집계",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pQnhXWjFfa0toMk1rakllQlJISG42bWplOGJVV2lJVlprMUUzUFRlVm05eEZBVDBCbi1Zdjd2ajJUWDBXRS1RLWVuWWhIa1lNcWVuUUNZZk5kQdIBWEFVX3lxTE5ySzZWZHB1VWpGbExMRkVkQXJpM3dHZnRvT3dSS1UwSjk3ZTJSNWFYWHhZYUFDTVZpZzFpbTEzS0lGdDlRWW8tdUhfZlh3ZnN2RWkxN3FWNW4?oc=5",
 "press": "아주경제",
@@ -3366,6 +3389,13 @@ window.NEWS_AUTO = [
 "types": [
 "effect"
 ]
+},
+{
+"title": "의료기기 광고 제한에 에스테틱 업계는 '유명인 이미지' 경쟁 치열",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EY3pQOXNCcUJrUUNwZWJwSk1uUW5VWlpyWVlTYS1TQ1A3VEZhV19SeFBMT0dEbEhHWTBMMXJSTlJ3cDlFeG9xb05Va0dQU3p6UzlmX2swSXg0V3dGTnJUS01WbjFINmp5dl9J?oc=5",
+"press": "히트뉴스",
+"date": "2025-06-17",
+"types": []
 },
 {
 "title": "인플루언서를 활용한 병원(의료)광고는 어디까지 허용될까",
@@ -5432,6 +5462,15 @@ window.NEWS_AUTO = [
 "date": "2022-04-18",
 "types": [
 "title"
+]
+},
+{
+"title": "치료경험담 등 불법의료광고 286건 적발 > 뉴스",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IV3hBLWxhRnVndTVURjZQMzJnbHFEaW14RDdWUDhtZ01xWXZsVDZoMnhjeGg4SHdYS3VyT1pvVzJ2dDRqT3NJaXY0Nzg?oc=5",
+"press": "한의신문",
+"date": "2022-04-18",
+"types": [
+"effect"
 ]
 },
 {
@@ -7986,6 +8025,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "부속 아닌 협력 병원도 '대학교' 명칭 써도 된다",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyWUltNmZfYlNiTFZKelRtS0JJQlJhZ0hZeDBtdGVXRGRkdlZfdS1sTENqZVBac3FwaFV1M1JkdzJUQ1pocHlMZXhkSEdpRzA4cGR5RVpVTHV6UGl0b0xMdXF6cjRPbTZyVC04WnhlTnlFdw?oc=5",
+"press": "의협신문",
+"date": "2017-01-07",
+"types": [
+"title"
+]
+},
+{
 "title": "의료광고에 ‘전문’·‘전문병원’ 명칭 사용 주의하세요!",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QRVc4VGtQMm85T2NvcjhsZnlwZ2lXTzJ0UnRCMDRaWjd1ZXBOY2FJUGU4ckFpdEJYX3VCR0N4NWFwb1F3a0xGX2FNcVc5LVF2YldURmxYekNMTlBWVE1kR1VHTEFOekl1TXFz?oc=5",
 "press": "한의신문",
@@ -8113,6 +8161,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NaWdTazhjSXd4VzlyVXBYakhXS3gwVXhvcUlEaDBvMFJnQlVqOUViNHpJWjlKX1RPNjhNOElOOUNRMVpqenExdmY1SWYzcW1oX1hUdlZESWptSS13b3FndFBsdUZySFdiTDVWZGNIdlZJUQ?oc=5",
 "press": "의협신문",
 "date": "2016-11-24",
+"types": [
+"title"
+]
+},
+{
+"title": "의료광고 자율심의기구 등장…사전심의제 부활하나",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvOUpfQVZYWkY2alBfNERiVnhyZEpxM1ZQUnliSVNRVmpOdG04emZ4ZkpPMERGSEFmMnE2YXRLVWYtX2wybzBxc1FkRVZUZWRNaXFRUVRjYl9EaENYSDZEZEVXbnVxa2pBR0tGaEkxTlQyQQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2016-11-03",
 "types": [
 "title"
 ]
@@ -8344,6 +8401,15 @@ window.NEWS_AUTO = [
 "date": "2016-04-21",
 "types": [
 "title"
+]
+},
+{
+"title": "피부미용·비뇨·한방, 허위·과장 의료광고 '정조준'",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XNnRtb3hQOWE1ai1tOTk1TTdZM1ZKZGh4YWotWm5ubE5ZckJvVVNTb0tWQ0ZRN0gtaDZTdW9nZXh4VW8wcDhPb3pjeUk1dHZNblVKa2VrcnNYbzctUHhTcTdMdjlOZEJqdkVIWWR6NXZ3VVk?oc=5",
+"press": "메디칼타임즈",
+"date": "2016-02-06",
+"types": [
+"exag"
 ]
 },
 {
