@@ -2944,6 +2944,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "보건복지부, 제5기 3차년도 전문병원 9개소 지정, 2026년 118개소 전문병원 운영",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xcGFQRVdXV0ZXZ09mNFdBRjlZWERxWGM4czZ2Q1ctX2NLcC1KVFNFMDFjV19qSmlsWFEzczJWVjBVWjJNZldzZklxbDVSclpkSTVRLVVRUkxfRGpvellqX3NjZlE1elk1MjBiaFBOZ09uSnl4QVJDSFlfa1LSAXZBVV95cUxQbXVuNVlTeVg2X01SV2pWNGpRckpjLXdkUjlSTnh2ZXF3cUtscU5oWWhGcmo4UzBwYU9EZ2VQM3VHelp5ci1GTmN1RkJsYTgwdU04QndlQWNnZkVJM1poQmcwWHItaFlSdC1scTVPLUJOQkloZmlR?oc=5",
+"press": "코리아 이슈저널",
+"date": "2025-12-30",
+"types": [
+"title"
+]
+},
+{
 "title": "“환자당 80만원” 브로커 불법 알선해 돈벌이한 의사 징역형",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iQ1gyN3JpSVdJRzFGcW5VQU94Vk5DLVdCVFVhbFFKTGl3OWt4Ni1Jd3p3T0V1dnJScnpKNUxzZW1USXFBM0k4d2tsMlN5al9r?oc=5",
 "press": "문화일보",
@@ -5988,6 +5997,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "국회도 불법 의료광고 근절 ‘정조준’",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40X0pUTkFELVRFeDRnemxoMmdaSVhWbkQxVHh4XzdKT0ZSVTB5cTdGQU5JOXJIMnRoYlQyMy0wLTd1bmxsTVViaC1zVVZmcnowT2RYeHg4NDF2S3Y2djk1bFlMc3NCbWJy?oc=5",
+"press": "치의신보",
+"date": "2020-11-25",
+"types": []
+},
+{
 "title": "모든 인터넷 의료광고 사전심의 될까?",
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rbFNiSDlCQlpoYWtsNU1qN2Zxb3l4ZmJsOTFKbXM4LU1xS3c4ZUlGcnBXY3otYXVxUmdXNUVKWHd4UEJ5SXBRQUJYMmVfR0FaMnJBUHh5NTdEWjNGTk5xdHRxNExOQQ?oc=5",
 "press": "치과신문",
@@ -5997,11 +6013,27 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "불법의료 광고물 처벌 문제 해결 방안 마련",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlFFbmZnWE9RbUppLWZfRGxWanpDQjRGOUtKS0wtQWFNQkNJYTM5ejJQaVBRcVEtakVPU0M0SFVidWV3aG4weWxfYkp1R3hZYnQ1MWloTEtaMC0yajFkbjZTS0phdXBoMHJjaTVlMGhqUjJQMko2aU9aN29WcEhteXB4cjNyeEg1Sm1jalNraHZrQ3ZwWC1WYk5HQXlSd0x5S3gwNlU0NXl0VDRFbmV1OUp1d3hlamhRemYzemlhbldJc29TdGw3M05nRQ?oc=5",
+"press": "후생신보",
+"date": "2020-11-19",
+"types": []
+},
+{
 "title": "불법의료광고 상습게재 10개치과 검찰 고발",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43MEtoMWRFSXh0Z3AwQVE2WGp3QjBNSmJwb3Y5TkNPWUEzQnhxczJnSDF3VzBhT0ozVTVVQTh5V0ltM2ZhZWV4cjFSUXNsVkowN3dQM0pBVzh0aVhJelA5dnp0bGMteE5l?oc=5",
 "press": "치의신보",
 "date": "2020-11-18",
 "types": []
+},
+{
+"title": "인터넷 매체 의료광고 사전심의 대폭 확대 추진",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xQU9oNTgtelpRNkUyOE5tbk5ReC1GSkdaZTFVTE1acEk5VmZZMjlfSkJyQkxKZVhGblNEZ19ucndsNThVcGI4Y2d4N2E5NGZRSEFVT3o0VW5aM0VXa2pzeUkzeDBCQ0Fa?oc=5",
+"press": "치의신보",
+"date": "2020-11-18",
+"types": [
+"title"
+]
 },
 {
 "title": "무분별한 '인터넷 의료광고' 사전심의 의무화 추진",
@@ -6159,6 +6191,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "방송 의료광고, 금지해야 할까요?",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xcVJKaVpMd1lqZ2I0T0hrendGdXkyY2dIUkhfSVRxX2s4bjhFZEdvNVI3djF4VGRxMXhIWWN5OWY5MlJoSEZNV0N1RDc2cUNSSHUyMmNZRHg0OUN5N1lXbEw3eFFsVTVM?oc=5",
+"press": "치의신보",
+"date": "2020-09-02",
+"types": []
 },
 {
 "title": "병원 홈피에 특정 전문의약품 이용한 비만치료 광고 ‘위법’",
@@ -8153,6 +8192,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "홈피‧어플‧소셜커머스 내 불법의료광고 모니터링",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wNmczLW5BTmJuUlRxUFZ3bFJnMWV5TlJRNjVYbW9UbFNxcG9EUFE1Y1ZmcTlTUVpsNjBvNWZiMUdZTk1uU1JfRlRJbkFzd3ViVVl6NzJHNnhROE1INzlrZXdLMWJEWUU?oc=5",
+"press": "메디포뉴스",
+"date": "2016-12-26",
+"types": []
+},
+{
 "title": "강남 피부과 65%가 명칭표기 위반",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qNDc0OXMyZ256M21FQ1BHdTQ0dkJZaUlrdi01UHEyVWY2R0tnR0ZFZWdxeV9LMHBYM1d3U3paRE9nQWM5aWJ0S0s4OWhjV3BUS2M2Mk9vb3lsOHE3LUI3M21KeGlGYmVQ?oc=5",
 "press": "치과신문",
@@ -9259,6 +9305,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "가짜 전문병원, 국민 혼란 야기한다",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xNTBaTmJvaVNra2Y1VDdpQk85R0cyNVNNbGFTZEJIb003WEYzY3JKN0JoMEE3SUI4eExOMnJVS29YR0ExQkFfODVrVGxUMEdDNDFkWFd1dWVEQVB5OFJv0gFuQVVfeXFMUGVieG4zT0dMZTNNdUNCdFRtTC0xS3FDMGFjMXBUMmltSnJxVGxNWmN6cHpDVU1wTGw4VGhTWUpRNzRkT3V5clRNZjI4czRxZDlpVHpQSWtXZk9OSUQxbVBFU05WWW1ybGNXUFpHdHc?oc=5",
+"press": "토요경제",
+"date": "2012-09-20",
+"types": [
+"title"
+]
+},
+{
 "title": "‘전문병원’ 유사명칭 환자 혼란만 가중",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdFNvSTIwamJZSWl0RzRtem94cTNDWlpObnEzTEIyZU44WjY0LTd3NVdtNXR3aElFSHY3TWdmQi1pRkZBdENtbjFkVEM4QzAxMWp1UUxsSlg2ZnJSMEpxTw?oc=5",
 "press": "메디포뉴스",
@@ -9312,6 +9367,15 @@ window.NEWS_AUTO = [
 "title": "[뉴스 쇼 A타임]보건복지부, 전문병원 사칭 집중 단속",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zTTk0bm5naldXSVhuSV9qRTRIOUlpek1VSGRETkVwOWg5MDFCS0pIOThDN09pVWJJWWhGYTRHUHU5R1BpOXY1Mnd3YTY3UEtfb1F3R3ZmWDZHRm5ZSVFJZdIBYEFVX3lxTE1zTTk0bm5naldXSVhuSV9qRTRIOUlpek1VSGRETkVwOWg5MDFCS0pIOThDN09pVWJJWWhGYTRHUHU5R1BpOXY1Mnd3YTY3UEtfb1F3R3ZmWDZHRm5ZSVFJZQ?oc=5",
 "press": "채널A",
+"date": "2012-04-05",
+"types": [
+"title"
+]
+},
+{
+"title": "복지부, 가짜 '전문병원' 광고 집중단속",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12XzlBbDN4azMxM2RDQ3pfZm1vY25MNTVXZ2ZHWDZfb2E4WlZ0YTB2T01SaEtzUm5rbGcyRzdzQmZCbU9BejExZ1A2TzFpaHpiWWdZbWNNTnRrd1k2?oc=5",
+"press": "MTN 머니투데이방송",
 "date": "2012-04-05",
 "types": [
 "title"
@@ -9702,6 +9766,13 @@ window.NEWS_AUTO = [
 "exag",
 "title"
 ]
+},
+{
+"title": "의료광고 규제 위헌제청",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DNXF2bXZ2WGlmRVRxS0dscFNSUm94Z1lnM1p1eWNWaTNfUG1KNXlTY0JJNWJqemtpWEpwWnpTZGExMVRhelk4TnpnR205TzZfbVpRUl8wYk5ldkIxbHRSVUpoWmwwdUZvdm1F0gFwQVVfeXFMTWx0cXQ5di1QZl9tTFl4UGhZM3hwWWRxQm1qQ3ZaYUhaLWhaSVBEZzVfVW04Y2lTWWJRTG50eEdEbURlTURwV3VSTTRDN1VYREdacW5WcnhyaFJMQzY5TDF4czhjQlZLOXRlaEVzRXlNUA?oc=5",
+"press": "한국일보",
+"date": "2003-02-07",
+"types": []
 },
 {
 "title": "의료광고 범위 확대된다 홈페이지·수술건수 등 명시 허용",
