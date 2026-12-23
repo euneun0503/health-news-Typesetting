@@ -1,6 +1,22 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "신라대 미컴학부, 치과 의료현장 연계해 의료광고 실무교육 강화",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12OE9lYUdhRkRpRHUxcDgwbm03Y0t6Q1hUT3VZZktYekNMRkhjVjlSeF84SVJ1TTROUFlZSFZIXzdFdXg1X0wtZmNCQUpxRUNLb3lvUDNqYjNnV3Y5OUFOd3gycw?oc=5",
+"press": "국토일보",
+"date": "2026-12-22",
+"types": []
+},
+{
+"title": "병원 홍보영상, 질환 정보와 진료 안내 중심의 드라마 기획",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iN1pEV0JJVGJwVXVfUGI2dlYxNFM2TmNwNWs4X0x1R3hJTXI2Nlk5Y1hHODRtYk1CcVBuRjhiNVJJamwxZW14QlNLMDRIc2FkYWZF?oc=5",
+"press": "패트론타임스",
+"date": "2026-12-20",
+"types": [
+"title"
+]
+},
+{
 "title": "광고대행업체가 ‘임플란트 지원금’ 상담모집 후 치과 연결…법원, \"의료광고 아냐\"",
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14dmpqeXRnLUkzdHJLZzExU0ZvWHNvVWhkSzVidFNjYmw4VUdHNk1GeUgxR0hUcms1cVQwdjZVYUdDcm1oa1JNeWt2VWhMQzkxWWZGTUpwZw?oc=5",
 "press": "MEDI:GATE NEWS",
@@ -145,6 +161,15 @@ window.NEWS_AUTO = [
 "press": "덴탈아카이브",
 "date": "2026-12-10",
 "types": []
+},
+{
+"title": "'저가 임플란트' 광고로 환자 유인…경찰, 치과 등 200여곳 수사",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CWjhTWHc5Uzc1ZnMtOW9ZN1ZsdEUxWHgySTlJMzdOUUp1MDJzNFZ1MmNFaDhTcjBEWTl5SjNLMlFjcDluTlljR2tIeFgyZGgwWFZiRmdDYUItdw?oc=5",
+"press": "파이낸셜뉴스",
+"date": "2026-12-10",
+"types": [
+"lure"
+]
 },
 {
 "title": "회원 53% “덤핑치과·불법광고 해결” 최우선",
@@ -626,6 +651,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "AI 가짜의사 추천 광고 ‘금지’…의약품·기기 ‘제재’",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xZFNNQWNsYWt0X1lEUW5NbzR1QlVQUGZhZVoxLTN2ajh0NUVxcjhaSF9nam1YSUN4VWhOWU5fWUhoenlFRHJYa1JLZW9teEhmTXlKajYwb3NwU2U1aDR4WUNocw?oc=5",
+"press": "데일리메디",
+"date": "2026-11-26",
+"types": []
+},
+{
 "title": "\"이 얼굴이 이렇게 됐습니다\"…직접 사진 올리며 쓴 후기, 뒷광고였다[미용의료 플랫폼 민낯](상)",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OZlBEM0ZKYTE3VV9sTURocVRfRDM2djlMRnZ1c2ZwZHlIYXN6cjBkaTZaYzFETmg5U1V4aHIzVGdCTTZ2OWlJSndjQzlDQkQ2MnBMaDhKT2dheGVoVDFsYw?oc=5",
 "press": "아시아경제",
@@ -866,6 +898,15 @@ window.NEWS_AUTO = [
 "title": "병원장 9명 등 58명 적발…환자 알선 ‘17억 페이백’",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FM0NnSmtFRjEzbUdFRk5RY2ZseUVkQjFCWkxWMnQxREJoM0drWi1uTkdEUTF3YlhKTGwtaHg5dVduVFBZNldVd2lQTWhhdXZBOXEydjE1V2NXY1dBcUZaNjVfSUpyX3gt?oc=5",
 "press": "데일리메디",
+"date": "2026-11-12",
+"types": [
+"lure"
+]
+},
+{
+"title": "병원 시술 할인쿠폰, 알고보니 불법 환자유인",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sbi1ySlZETHpnOFYteUNnc29yRVFZZFVJNXd0Z1ZFWGxObVBRZXJxM1l4ZWtiUmpLRFJPU3BBeEdDNUZwRGp1MUc4MGdZdnZSekVsRWNB?oc=5",
+"press": "로톡",
 "date": "2026-11-12",
 "types": [
 "lure"
@@ -2049,6 +2090,15 @@ window.NEWS_AUTO = [
 "title": "3개 성형외과 ‘뒷광고’ 철퇴",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWFFVaG9KR2czTmMweGxXZjZZRHJCdmdONkZYcEtqUEwxNTRSSGN2ckFMUG1HOUZhM3hRSXFIN1VuTHR4ZWNISzQtalZxSUk1SXctQllSVGpsMURtcTVqalA2SUoyZ0NWeUE3NnVn?oc=5",
 "press": "더리포트",
+"date": "2026-07-13",
+"types": [
+"effect"
+]
+},
+{
+"title": "성형외과 '후기 뒷광고' 공정위 제재…8년간 반복된 기만광고 실체",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92S2JEQXhkMFBIY0NlSjQwNG1iUFNnUDFtWTdJRjB4TVFTdF92UHFHWkZsSlI0a0c0aWJweU1hUW5nMmMzNkpmQlpMdFFhb3hHcGR4dXpEWXFEc1pzME92Q1h4MWx1NWt2TFE?oc=5",
+"press": "데일리팝",
 "date": "2026-07-13",
 "types": [
 "effect"
@@ -5411,6 +5461,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "병의원 불법광고 게재 일간지 무더기 경고",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XbHVVWjN1a0xvbXp0dU15VzA2ZU4wcVNWLXo3WUdtaFFOTzBTSWlYZVFuRFhZbGdsSXJZTTFkaUlVdXlLaE9PR2x4cW9ULTBhU3diUFhaRlpsWmZJdjNuNUNmcWpKOEVxZW15dl9FTQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2022-05-20",
+"types": []
+},
+{
 "title": "치협 17기 의료광고심의위 출범 박상현 위원장 연임",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OcUgxekVHT210dTJ2elpqVkhlcERqWFZhalZITE5ha1NiNEV0YV92RnVfZWxHSHVRdTdCdElVMzJfSzNnNXFCakl4ckVRS1pxOU85LUg4c1UtenFxNy03SS1zczFZdS1v?oc=5",
 "press": "치의신보",
@@ -5423,6 +5480,13 @@ window.NEWS_AUTO = [
 "title": "강남언니, 미용의료 광고 자율검수 10만건 돌파",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14YTU3clN0cmVwNmFRZUtFZVNoWmJ3T2M5NjZISUIzVDFRbzhjVmpiX1Z4MFBOT0dDckJ2c0dzYkZRMncwLWdKbjN4YUVYZFByWnRQMWJqQ2lGNmNjSmV2b0Y1QlZLb1BwSnNaUVB3?oc=5",
 "press": "라포르시안",
+"date": "2022-05-17",
+"types": []
+},
+{
+"title": "강남언니, 미용의료 광고 자율검수 3년간 10만건",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OcTRSMHhwdi1GVzVCS21Sa2c2cmY2dk4tUzA3Y295OG1IWmRCd1VveEVBcGZGWVVVYlphNEVzdEd4Y05DLVJvQWMwTDA4bEpINldhdlZiWDB6MVczTk5VaGRQVWRvbEZ0QUxkbWp2WXdGV3fSAXdBVV95cUxPaDk1VTY0eEluaVlFdnd6MnBFYzlKMkxZb2cyMVQxRGg0WGtpZ1RCV2h2UGE3MWotbDRPcndZam9lT0Q1Z3BmZ1gzeGhLUnpSMGhQTWlSaEdKQUExbVROaUdjaXF0Yk1PX1lIR2dLY2RvSXRpeXg1OA?oc=5",
+"press": "스트레이트뉴스",
 "date": "2022-05-17",
 "types": []
 },
@@ -6122,6 +6186,16 @@ window.NEWS_AUTO = [
 "date": "2020-10-08",
 "types": [
 "effect"
+]
+},
+{
+"title": "사전심의 대상 사각지대 놓인 의료광고…‘유튜브 뒷광고’ 난무",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82TFhmWlR6RXBtczBfUkJCanViUmFSTklCXzBGNGpySERJby1TTTh5NVNIMlhBbkM0SjNrS0pUTkRCeDROUjdTWnBoUkpZS2R2R25tLXVPM2ZYcE5Ca0p0emF1N0d0MzhEWHhRSXhvUdIBc0FVX3lxTE1jSVkyOEFjR0NlYnlmNVY0TVdoZmhnTFdPQ1JJWkdKRjZvUjRsUU5jbHluTThXUUVvbzNwTkZEd0hlRkJCa0h1MUFROFF4NERxdVc5SFpTVUpUc0ZTa0Z6VmhJWms0UnVxTl96Z3VuVWdlTzQ?oc=5",
+"press": "청년의사",
+"date": "2020-10-08",
+"types": [
+"effect",
+"title"
 ]
 },
 {
@@ -9376,6 +9450,15 @@ window.NEWS_AUTO = [
 "title": "복지부, 가짜 '전문병원' 광고 집중단속",
 "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12XzlBbDN4azMxM2RDQ3pfZm1vY25MNTVXZ2ZHWDZfb2E4WlZ0YTB2T01SaEtzUm5rbGcyRzdzQmZCbU9BejExZ1A2TzFpaHpiWWdZbWNNTnRrd1k2?oc=5",
 "press": "MTN 머니투데이방송",
+"date": "2012-04-05",
+"types": [
+"title"
+]
+},
+{
+"title": "복지부, 전문병원 유사 명칭 사용 이제서야 단속",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlSkZPUWtocjBsSVhPdE5QR3lTUllTZVhhY1FTRi1ncGlXWFN4anR4VlBZLUdoVU92NlJWTi1DMXFNR19kSlQ2OWRDRi1SUnRiNmQ4TjI0bjJFQ2JsbGdIeGRB?oc=5",
+"press": "메디칼타임즈",
 "date": "2012-04-05",
 "types": [
 "title"
