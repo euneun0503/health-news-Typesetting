@@ -3173,6 +3173,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "[단독] 남인순 \"AI의사가 사춘기 여드름 처방\"…가짜 의료 광고 100여건 첫 집계",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pQnhXWjFfa0toMk1rakllQlJISG42bWplOGJVV2lJVlprMUUzUFRlVm05eEZBVDBCbi1Zdjd2ajJUWDBXRS1RLWVuWWhIa1lNcWVuUUNZZk5kQQ?oc=5",
+"press": "아주경제",
+"date": "2025-11-16",
+"types": []
+},
+{
 "title": "최근 3년간 위법 의료광고 1만건 적발...87% 사전 미심의 광고",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPTW5kQ21Idkt1RGhSbUR4Y0tQaXRkY19ZeUhPR0dtVk5hNGtuZmFZZUxVYU1adlpPV1N5ZGFXTW9FenZvX2dyWmc0RmpWTU12MktHbFBSUzRxSDI2a3I5UVYzRHNBSVFIcXU0?oc=5",
 "press": "메디칼업저버",
@@ -4542,6 +4549,15 @@ window.NEWS_AUTO = [
 "press": "치과신문",
 "date": "2024-02-08",
 "types": []
+},
+{
+"title": "[기자수첩] 단순 의료 이용후기, 믿을 수 있을까",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14VExIbkNuekJEcUZQWUJaQVgxbERqcm9RNVpBWkRUM3l5SHk3QVVyRnRhQzQ3Rm5sQnRBYmpubE14RW9UWkJjUWdwX0xfVVc5ZDI4U1dTeElKRjJzRXFWS0tBbw?oc=5",
+"press": "프라임경제",
+"date": "2024-02-05",
+"types": [
+"effect"
+]
 },
 {
 "title": "심의번호 임의 기재 등 의료광고 검증 절차 마련 촉구",
@@ -7633,6 +7649,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "전문병원 표방한 의료기관 404곳 적발",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Xdko0RTFBa0xUc2p3SzMyMVIxenFQdkJxVlN0RE9MbkNfUjBkb1RrdjZfOWk1ZEFzZS1KN04wWkZZNmZsY2hCZmtPeEVYTHdtYzRSLWN0OFRSYVZYQXlKdzNn?oc=5",
+"press": "메디포뉴스",
+"date": "2018-06-20",
+"types": [
+"title"
+]
+},
+{
 "title": "9월 28일부터 의료광고 사전 심의제도 '부활'",
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyanFiSTYtQ0x1OVhaS2l6ZFlCVmZzaExEb1AxcVJJQ2ZIYjY2TFoxM3BZR2UzaTBnbGVKUDNRaHF3SWhyUVJBdEZ0MmUyRk9ZZUIwYkJLQS1wcG1adTN3LWhqdWo1aXZDRlVGMFdBaFFadw?oc=5",
 "press": "의협신문",
@@ -7697,6 +7722,15 @@ window.NEWS_AUTO = [
 "date": "2018-03-19",
 "types": [
 "exag",
+"title"
+]
+},
+{
+"title": "의료광고 사전심의제 부활, 불법광고 설 곳 잃는다 > 뉴스",
+"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOM1VoSmYwZEhNOG9uZTBLVDhFa0x1RlpEdzNwNmVBUVFWV3RidzV2SmRtMGt2cXFkTVJfT2dscnpuazg1eFlxbVl2VVN6VllNQ0JFeGRsSXJPUTBRd05KQWc5S3NLQWtxOGpsaG1TMmxwS3oweUdBSzRocDcwQlk5c3RhYk5HcG9ZQXZvZ2VxSUNaRUlFWTBPT0JsS3lIamhHYXd0QUY2QUFkOVpselA2OFgySXM2RGFFU0h1S3MyX0RUaGxhNG5qWHVPdjFDY2ZXWmE4OEVEaHlzRGZTaHFsVkozQ0hYRnl0dzRFb2ppRS1ZaTJPME1zVWJYQVoySnp4ZUlZbFZIRnB3LV9v?oc=5",
+"press": "한의신문",
+"date": "2018-03-19",
+"types": [
 "title"
 ]
 },
@@ -9286,6 +9320,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "허술한 의료법, 병원 홈페이지 불법 광고",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zQWxTU29CRlhIN19CYlJnTUduTFdKZWVQUkZEYUJhWFNjQTNiRUtOSUo2ZDBuQXVkUHRKYlo0MU1wdHpPYXRIX0V0ZHpFYmZmZklV?oc=5",
+"press": "이투데이",
+"date": "2013-06-26",
+"types": []
 },
 {
 "title": "의료복지몰 '불법 유인·알선' 방치 왜?",
