@@ -2043,6 +2043,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "에이비·디에이·뷰성형외과 '기만광고' 적발… 가짜 후기로 소비자 우롱",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94WVVRSmNXZEt4cmo5WVplNVhjSFN1VW11NExoUGZKYkxpREROS3lVVDNLc05tN2YzcVJNREZBX1RGUWtFNTRoU19QN2VZNGRLUTVhcFlnMEJyb1hFN3ctVDJuVUxUeTdXVkJIWm11dGdyOXRzSjVvN9IBckFVX3lxTFA4UGtTS2dxTXlTUmM1LVFSZXdXbTZYTXdxbmx5WWU3QnAzM3A3UkxKcE1LZ091bkU4Q0dfQWctUmFBaUNTdGg5dVR5MHFYOHU3ZnlQQW42U0pOcy1ibjJMb0hMamItVEU1MEttcTN6QVQ4Zw?oc=5",
+"press": "일요주간",
+"date": "2026-07-14",
+"types": [
+"effect"
+]
+},
+{
 "title": "성형외과 ‘뒷광고’ 3곳 무더기 적발…공정위 시정명령",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VWGhzc3QzQ2FNYW1Bb3AzQkUwMzNQcFRPRmxNbWVub0VkMDhYYmVzclhVOXl0OGhPa1dpeDZLMEFSX183RXlFMGJHUUp3NGJVdmI3SGFBQmprRFZUcE9raWUtM2NGUms?oc=5",
 "press": "medicalworldnews.co.kr",
@@ -2418,6 +2427,13 @@ window.NEWS_AUTO = [
 "types": [
 "lure"
 ]
+},
+{
+"title": "의료광고 규제 회색지대…확산하는 병·의원 리뷰 이벤트[안치영의 메디컬와치]",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWVGSTd2VkpnOW1pLVNmdmI3QWFYVWVMVWVYLUxjZWt2a2NMZmJBV0JJR0xKelpMSFN0LTYzUFcwM20xNFUtemMxZUJOdDdRdWdONHVVOWM3d0RWa0hlc2xGWjRNb2twRDk2dGw0UWtHOTBFODIwNW00b0Jmell1Mw?oc=5",
+"press": "이데일리",
+"date": "2026-07-01",
+"types": []
 },
 {
 "title": "\" 형사처벌·행정처분 부르는 의료기기 광고···사전 법률검토가 관건\"",
@@ -4404,6 +4420,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "페이스북 인스타 의료광고는 괜찮을까?",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zVXVIWGxyUTRfc3dOekl0bjNJREVmOTQtX0NRMXpHX1BuQnRORW45OVNMNTdVbjd4QkFGd0U0WlM1UTFVaXljQlNxM055czdjUmhnZWxYSklXaGVDVzl4ZHNiZ3ZmUm9vNFM0ajV4OGZ0RTg?oc=5",
+"press": "메디칼타임즈",
+"date": "2024-03-20",
+"types": []
+},
+{
 "title": "‘당근마켓’서 허위 인증 광고 치과 검찰 송치",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oUkVZcmp1cXltb2FfSllWUnpHSDdlRWVLM3ZtVjBsTTQtM2xac254TzZwTUlORlNHNXNXdzZUWHhNa3AtaGFYY1VqM0E1R05aaVVWb256dzVXaEpPQ296UWgyRWdCUzdy?oc=5",
 "press": "치의신보",
@@ -5236,6 +5259,13 @@ window.NEWS_AUTO = [
 "types": [
 "lure"
 ]
+},
+{
+"title": "“SNS 화장품 광고 속 의사, 알고 보니 배우?”…소비자 기만 광고 의혹 제기",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWZUkwdjZtSDVIc3I1RGFxU0dfeHotUTZtNml1bUNKZTFuVE4tSGVOOVkyeHFuRFVkS0h5dFhwdjJPOS0zS1JzZWNFeU5QUGdqSGpSOXFCV1UtOXpDdXFhQ0sxMGtpWVZ5bXE5dg?oc=5",
+"press": "메디컬투데이",
+"date": "2022-11-25",
+"types": []
 },
 {
 "title": "[칼럼] 기업 존폐 좌우하는 의료기기 광고...사전 법률 점검 필요해",
@@ -7871,6 +7901,16 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "수술 과장사진으로 소비자 유인한 9개 병원 제재",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wRDVpdmFpQVZhWjJzbjBEYWZVUkNVaTQwSEJmMWQtRm5EZjNOZFUyaURhN3ZjSm95VF9EVjB4WmUxejBLVVhBbmlFdU51Wmd6REV6dVVHQkpIYjRUanB3QjF5Nk5KZUpJSHc?oc=5",
+"press": "우먼컨슈머",
+"date": "2017-09-18",
+"types": [
+"exag",
+"lure"
+]
+},
+{
 "title": "성형외과 등 거짓 광고로 소비자 유인한 병원 제재",
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ndEpFazV5dDlZSWVyMGlUc1Z3X1RHeEVlUE14M29iRl80U0t5WnBVNmRmbDFpN2xDUFVMQVBnekgzdDdDbXREYU0zaw?oc=5",
 "press": "뉴스1",
@@ -9329,6 +9369,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "유명 성형외과 의사 검색하면 자기 홈피 링크되도록 광고한 의사",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tbHVnRmFMX0I5TlROcFViMW5mM0pTbjR6WnZ0TTJYa0pUa2ZkSFJPRzdzeGR1cDcxbUtkZGFFRjBLbFlaek92Rl9vcS01bzFObUllNF9pWTNFWFlJblZKaFFiNzd2X0VqTmVFYdIBcEFVX3lxTFBRUVQwcGExSjVoZFl4SmszajFncDJ3RzNid0kwWW9lYnNJZjZNMjhVdVp1WElSdnRrT0hDZ29Jc09HaDJHaDk4NEY1T0ZQemdVWnRXak5rU2VSQjR1WkpEZjBUdW9HSkdZZEY3NnRZXzM?oc=5",
+"press": "법률신문",
+"date": "2013-06-24",
+"types": []
+},
+{
 "title": "의료복지몰 '불법 유인·알선' 방치 왜?",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tc0Y3NmwteUZHS1RTejMtZEVKbzFhUmVSWVlseDdzN0drS2JZaWQ0Q1lWbWk2RTd3eDVQYVZkcm13c0g0bXZKdDh1SkpQaGZrbmxWNm1yZUNYQW5zQnpMX0FscHExaXprUW9wYQ?oc=5",
 "press": "건치신문",
@@ -9503,6 +9550,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "복지부, '전문·코골이' 병의원 인터넷광고 전면 금지",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSSVJYanlnRDd6MEo4ODI5a2hJOEU4M29qUnJpTi1Hb05kU2t5bXdSTVJvUVo5blhfdUFNWjFCN25WQk5uYU1sS09KQ2JSNzFWcUlz?oc=5",
+"press": "메디칼타임즈",
+"date": "2012-11-20",
+"types": []
 },
 {
 "title": "의료광고와 영리목적의 환자소개·알선·유인행위",
@@ -9702,6 +9756,15 @@ window.NEWS_AUTO = [
 "date": "2011-08-26",
 "types": [
 "exag"
+]
+},
+{
+"title": "치협, 환자유인 혐의 유디치과 고소",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WUzdpYm1wQ0RZNDhVSEVkVVcwRllqbnBZOWUtaDJNSjhvUnF6RlpxSnljSDY4Njd6Q05RTlBRd0ZHanNrMnM0YUtNbmluUVBjYzdDLVFqdXA2RTk0NnhFU00yY2lWWTg?oc=5",
+"press": "의학신문",
+"date": "2011-08-16",
+"types": [
+"lure"
 ]
 },
 {
