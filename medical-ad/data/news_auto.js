@@ -1,6 +1,16 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "허위 성형후기 수사, 병원 원장이 확인할 혐의와 쟁점",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aWFBMTWVDa25iQVFGREJvb3hlZ3BuRXBZWkNMTU8tTDRiRkFZNUlnb0FuZzZiSHliMnRYd1BnV0lKR2JUN1h6cGpERVVOdTQ?oc=5",
+"press": "로톡",
+"date": "2026-12-28",
+"types": [
+"effect",
+"exag"
+]
+},
+{
 "title": "위법 의심 의료광고 1만 666건 중 87%가 미심의… 병·의원 홍보 전 점검 기준",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RYzg2RC1YR0NFUUFwdTNHMFZONl9Ic3pjZXk2R3FzTXhzVjFyZHduV1pQYnVXVXFoQVFvMzZRU3Z3V0lpMDBzTDlZdE5zUU0?oc=5",
 "press": "이뉴스코리아",
@@ -4303,6 +4313,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "“‘수술 없이’·‘부작용 없는’ 표현 안돼”…인신윤위, 부적절한 병원 광고 주의 촉구",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91a3BZeHhBQ1VoeGFqRmJ1bms3cTNoVHcwcmFYbHVOUkFNSGx6dGR6M0luWUpVNUcxRUtySHJLcGh5V29nRk51QXZSVHpDblZOWlJ3N21EdF9xVUd5bk5oX0s1UVVwQk9Eekpv0gFvQVVfeXFMT3ptU1dSUlktaGFWMTdObWxfLUswR0gyV3ZhdE8wWUdpRWI2cnQ2SENFcDUtT1dhMlZzam92QUduOFlELW5KTU1mTi1ocmNOcWNRUkFvOTF3LUtnaWNWYU1nZzFYM1JrMFEtV1I2dEVN?oc=5",
+"press": "투데이신문",
+"date": "2024-08-13",
+"types": [
+"safety"
+]
+},
+{
 "title": "이 의료광고, 불법입니다! 규정 안지키는 지역 병원들",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZ3lPdC1ERUM0OS1JR1pRVjlqMWN2Z1pOVzU4aUs3MkJzVmJwN3QzVVZiYUdHbXZGLS1BTUJqYWJSN2k0NlA5NGFqTmF6MEl0bWxwTnJNakYwY0VZSEF2STNMeHo0TTd0NXdTQXh3?oc=5",
 "press": "충청투데이",
@@ -8206,6 +8225,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "‘현금지원, 선착순, 덤’…인터넷 의료광고 30% 불법",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93bzVkcUV5Y0lxWExGRG4ybkV4THdXYzFfRmtnTG4tZTlDbHFabnprTmhYSmlaZnJWQTdMREdBc3UwZDFuMTh1SlkzLUF0VC1jNUVPZ0I5LWVRUmxTVWFuVHc2ZWxtejRJSkE?oc=5",
+"press": "중기이코노미",
+"date": "2017-08-08",
+"types": []
+},
+{
 "title": "특허받은 성형외과 시술법? 사실은 허위광고",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qSnppcGt3ZGQ2d25wWVhyRFFyd1dkbEc4R1g4d0xRZk9Rbkljck5rM1FLWkNtZGVVWkVzZ21JeTlkQ3h0Tmd6bjZkYlNWaWYyVDNvemZLbFl1SFNCajNNWVo5V1o2QU0?oc=5",
 "press": "연합뉴스TV",
@@ -9348,6 +9374,16 @@ window.NEWS_AUTO = [
 "date": "2013-12-23",
 "types": [
 "exag"
+]
+},
+{
+"title": "의료광고심의 개선 없인 거짓·과장광고 못 막는다",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vZ25zbGR4TTA5Q2pZMkdsbndmYy0yTFBSTHZqQzhPVVBQekFWNUhETUtBUUYyT3RmdlJRVWJGVHRmaTlVYXY2QmRoenU3Z0FnSzZuYlM1bktQamVNcEJvMjd2cElXWWNQ?oc=5",
+"press": "헬스경향",
+"date": "2013-12-23",
+"types": [
+"exag",
+"title"
 ]
 },
 {
