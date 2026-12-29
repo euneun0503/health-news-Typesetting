@@ -11,6 +11,20 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "치과 정보 없는 임플란트 광고…“1억 과징금 취소”",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xTC1NTnVvNkdIWk14bWw4aXU3NUtNV2Z4T3dMY2F0X19FbEpOY29BMjBKTC1jTzd5ZHlZdmJla0wwWmUtOEtaamxSUWUteWR3MldORGlzcHpmaXpFOEJVWEFUMG5fRzF5RHdPeGFaWkQxTFRo?oc=5",
+"press": "데일리메디",
+"date": "2026-12-28",
+"types": []
+},
+{
+"title": "경기도 특사경, 불법 의료광고 행위 집중수사",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYmd0UzYtUC1ldkpIYVJCRThyM3lHQVJ5TS1sdkc2X3pKNm5Jenc1aTJJNjY0S0JnZTNpZGFCcHhlaElLa2twaFExdnY4OE1BVUZ3NE53cVFaWkhyY2FpQkVRNzZBWTlhMVl4SllINk9Va1lNVVpDUFV3X1cxbnZnVlJhSWYyQVpVeTdmUlAyX0MzTnJtTHJnNTNZc2h1Q0dfemJ6REhjUE9sWGQ5dl9UbmJTLWNoTFdOWTAtXzBQUEFXN2Fmazhmb09WLWxzRjdlalN1bEJ5X0p3eHdG?oc=5",
+"press": "모닝투데이",
+"date": "2026-12-26",
+"types": []
+},
+{
 "title": "위법 의심 의료광고 1만 666건 중 87%가 미심의… 병·의원 홍보 전 점검 기준",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RYzg2RC1YR0NFUUFwdTNHMFZONl9Ic3pjZXk2R3FzTXhzVjFyZHduV1pQYnVXVXFoQVFvMzZRU3Z3V0lpMDBzTDlZdE5zUU0?oc=5",
 "press": "이뉴스코리아",
@@ -77,6 +91,15 @@ window.NEWS_AUTO = [
 "date": "2026-12-16",
 "types": [
 "lure"
+]
+},
+{
+"title": "빅5병원 우선 진료 가능? 보험사 과장 광고 국감서 질타",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4RE1ESFBnWnZURUd1Y1VOMzhCZ2ZWT2FPZ0Mya19JV3RZZWVHeVZWUjdhVEtQa0tMVTNBb2txekI3RmtMeXZDeUE4d1c2dUxCQjlNVEZvMllGVE9rMndaQXBoZzg3bDQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2026-12-16",
+"types": [
+"exag"
 ]
 },
 {
@@ -990,6 +1013,15 @@ window.NEWS_AUTO = [
 "press": "로톡",
 "date": "2026-11-09",
 "types": []
+},
+{
+"title": "미심의 현수막 광고로 고발된 치과 원장, 기소유예",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kclVRUV85NGdQdkUzQWJRSUlWRTIzT25jX3loRXpXU2drSThLYWs1YTNPYjVBYUluSEg1YzE0bXN1SGlBVHN4blJySzhheGM?oc=5",
+"press": "로톡",
+"date": "2026-11-09",
+"types": [
+"title"
+]
 },
 {
 "title": "한의원 블로그 전문 한의원 표현 과장광고 고소, 혐의없음",
@@ -3259,6 +3291,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "의료광고 자율심의 개선되나…보의연 제도개선 추진",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHOERyQmx2cm10anJYUE9GZEw0WVB3Y3FuQ2lWZDM0RldUQzNTcjVGd29ySHFCUVNyTWtVamtPRHREamZOajE0TWNQc2otVjFkOEItaUJkWlczb1pDVTV3YmF4cHpIaVpwai1FeE5BdGjSAXRBVV95cUxPUGR1dE0wbkVGc1VoOUhBdXdQaUxuRFNVREZVck9wU3JuckFFenNDNkhSS0FKeHFGcy04TDQ4ZnlNTEg4dG5DQjNuaGpiTXlreTJweHp1VEJxU1h4UDdmV25hYkdZQUJ5RUFWa0R2cWZKODE0Nw?oc=5",
+"press": "청년의사",
+"date": "2025-11-13",
+"types": [
+"title"
+]
+},
+{
 "title": "AI로 의사 사칭…의료계 \"SNS 의료광고, 제도적 제재 시급\"",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZcWZKeFZsMUxvZHVodmRlWTEwaS15eXZTUl92SWNDNzkyOEFMbjB2cTRhWXRxZkYxSTJLb2Q0VEFoLWlDcUo3SU5XTVBUQUtfR2xGR0ZLRkMxc2x0ZlRoTjJ5eUIyVzRyc1Nz?oc=5",
 "press": "메디파나뉴스",
@@ -5484,6 +5525,13 @@ window.NEWS_AUTO = [
 "types": [
 "effect"
 ]
+},
+{
+"title": "'버스 음성광고' 의원 마케팅 수단으로 각광",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIeHhTa0tQQW14Y0d0VU4xZ2pHS0ZQOVkxX2tTN3lJWXRoUmp1MGp0T0tqdFdVMmQ0Y0xBRU1uVEpZT2JZQTB4SURuN04xT3BlMF9hZnJZVzNIWlNtc3VGdEJCbUpYcUZ5Sy1UN0tjNA?oc=5",
+"press": "메디칼타임즈",
+"date": "2022-09-09",
+"types": []
 },
 {
 "title": "법률칼럼 병원 블로그에 삭센다 광고, 의료법 아닌 약사법 위반?",
@@ -8843,6 +8891,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "사전 심의서 사후 관리로…이달 의료광고 집중 단속",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VaUdhT2VCSXc2dkJPM21KQlhOZXRoUFl6d3ExQWE4enRocWt1OFNmLTZHVk41WjdVanBVeHloYVNoMWNQb1d2c2NQamtzZGlndFBFM2pic2JQazktM3o2cE1zbTYtN0FzeHBxODhWTnJCZw?oc=5",
+"press": "메디칼타임즈",
+"date": "2016-01-25",
+"types": [
+"title"
+]
+},
+{
 "title": "\"허위·과장된 내용으로 한 의료광고 처벌은 합헌\"",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FQUdqNUV3VlhKZ2JQWVRIU2s1RTFsX21tVFpiZmhCejhNaEp4bmQzRWUxOWxQajh6VnRNeTFCaDNwVEYya0xHZHNxaEFFd1lyQkNodHI4a0dCYUVaZ3JPRGx0VWhjZzBi?oc=5",
 "press": "intn.co.kr",
@@ -9663,6 +9720,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "복지부, '전문병원' 명칭사용 광고 엄격 제한",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yaUxCQnZibnNqYWJQZzRFaDNzVkF3c0dfU05UeXBCN0lvenFjREM4TER0SVl1bzJETHFaekxnTC1nMG84NGxMSGNWWjhFMW9OdzlPQVNIMUF6QVVEYjdlRFNTdG5SVHpZSmFIU2oyb9IBc0FVX3lxTE9BT01WaFA5Y2cxZ0lKb1hmY3RvUjVsTGZjenprVHpSZF9rbEgtaUNIT1RvYzFaM2V1bGJicXFDWlY1Z3IxTkQ4dE5CN2tSLTQwSUtuTzFpeThJN1pzbU1ocHdJdzVZcEVMV1c5ZkRqYl9pNDg?oc=5",
+"press": "청년의사",
+"date": "2012-11-20",
+"types": [
+"title"
+]
+},
+{
 "title": "의료광고와 영리목적의 환자소개·알선·유인행위",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KbkYwaGZuZExaSEMyeUs0ZElTTkJSdkZjMk81NG5DLW5DbGJncWJoV3NmRHozUFVlTkFhWkNnOHhuVGlpY1VfeVNEQkRQV184cy0wbmxnaENvTTlYZERtRjVjenY2VXhwZkxaSHF30gFyQVVfeXFMT0dOTnhuZkN4eTd2c3BYaTFWUWJoeGphUTN6M3JTRkJRUEczUU1WX3hKVUk5UG4xNGFyYXkwbzJhdVBxeHYyekNnZmV6SXQxZ2hDTkU0am42NjRSbFF0aXpfaFNvYzBYcWxwTlBYZkp1YVRn?oc=5",
 "press": "법률신문",
@@ -9881,6 +9947,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "강남 유명 치과 '허위 광고'…소비자들 '유혹'",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWXN5SjkxU1NmOHJGY0RlZHphX0FUdHltR3pVU1NzMERMbDBJWnZHZnRqNWhfSm5DRXFnUXVNWDhGS1ZGT1h2MEhFTU9zMlhGWl8wOVA1bVlIQlBMTVE4Y2xXa0JiNExsdVHSAWZBVV95cUxPM1hSaG9XSHVZakIyVm5ETWtoeGkyWGE4OG5NTnNVTW1uSk5GelpldFptVmZLakRpSXgwSHh6Z2tFQlBWNnVsRkFrRHhvX1BkekdDdVQzUXlNTldMMkRtNmNONlloTHc?oc=5",
+"press": "SBS 뉴스",
+"date": "2011-04-09",
+"types": [
+"exag"
+]
+},
+{
 "title": "부산경찰, 허위.과장광고 70여개 성형의 입건",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qMjBMU3hNNWlBTm85MVZhT3owbGhRbGQ2Z09RY1p2MTZyeFllOHJCeF9qYnZsYXhBMFp2OHNoOVNmMEUxVDBLdWJoVlh2MkVldTVqTHRCQV9yYllhYkhERUV2cFdBYVBFY0FLMHJR0gFyQVVfeXFMTTJKbmd6V0ozNW9NLTh2MC02N0VveE5MQlNONWluMHcyVG0zQS01NllldUZ5SnZRbExDWFpIWHAzTjlNbWpGZVhMbFYwN2NPR0JDd1otVDRkVi1KbVFLTzIxUktGSmlFdW1XWjlQRzJOV253?oc=5",
 "press": "청년의사",
@@ -9958,6 +10033,15 @@ window.NEWS_AUTO = [
 "date": "2009-08-07",
 "types": [
 "exag"
+]
+},
+{
+"title": "의사들, 전문의약품 대중광고 허용 부정적",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSFJuS1NEZU93dTlHd1dHMEltZ1JmR2M3ZFdLR0xJUWhvS3dqM0kwMUFKQWtQSzhHeUtMbUY0WF9EYzByRkxYbjdGZlB4blRVN3pLdTFXeDg3dDFpdkhMN3BNV1hvX0JHaTd0amhR0gFyQVVfeXFMT1c0Y2VPeG5DNXc4SUlMdGJSWVBnTWQ3Mmg1Y1FCelRwM1hLNlFFcmVUWTZMRUZPVGJ4QkVCU2RXNXBPb3R5U2JISW1wTlpWZm9zeVExcGdJNmVkamJtTnBiVUhrbk1iSnNrYWJJOU9VSFB3?oc=5",
+"press": "청년의사",
+"date": "2009-06-29",
+"types": [
+"title"
 ]
 },
 {
