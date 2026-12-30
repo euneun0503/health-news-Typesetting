@@ -1,6 +1,13 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "의료정보 글도 불법 의료광고? 의사 무혐의 사례",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00eUhqSGlGeklYWDZOTnJpd3RjUWZtZkRXQ0Zzc1BWTnJScXBHaEdjMmRxMkJkZVlNcW1MLUloTVRlUk9zZm4tbFR5bXhFcmM?oc=5",
+"press": "로톡",
+"date": "2026-12-29",
+"types": []
+},
+{
 "title": "허위 성형후기 수사, 병원 원장이 확인할 혐의와 쟁점",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aWFBMTWVDa25iQVFGREJvb3hlZ3BuRXBZWkNMTU8tTDRiRkFZNUlnb0FuZzZiSHliMnRYd1BnV0lKR2JUN1h6cGpERVVOdTQ?oc=5",
 "press": "로톡",
@@ -3300,6 +3307,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "최근 3년간 위법 의료광고 1만건 적발...87% 사전 미심의",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HeUhiSW1Cd0NQalVHWE84a3Zqa2xIRmJjd1BLc0REYk1XV29pZ2dodWlHbW5ZYVZvaG1Pd1ZTamtTVENvcDVBM2dBNERTRmprbEdVSnRzQ2M0U3UyY2cwV3BRTlN3cVc0NlZIck03eHI?oc=5",
+"press": "메디칼타임즈",
+"date": "2025-11-13",
+"types": [
+"title"
+]
+},
+{
 "title": "AI로 의사 사칭…의료계 \"SNS 의료광고, 제도적 제재 시급\"",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZcWZKeFZsMUxvZHVodmRlWTEwaS15eXZTUl92SWNDNzkyOEFMbjB2cTRhWXRxZkYxSTJLb2Q0VEFoLWlDcUo3SU5XTVBUQUtfR2xGR0ZLRkMxc2x0ZlRoTjJ5eUIyVzRyc1Nz?oc=5",
 "press": "메디파나뉴스",
@@ -3531,6 +3547,16 @@ window.NEWS_AUTO = [
 "date": "2025-07-11",
 "types": [
 "title"
+]
+},
+{
+"title": "일특위, '암 완치' 과대광고 한의원 검찰 고발",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VUWFTdHEwcEpzSXZTaVgwOWl0a29FYkY4S29zMS0wejdfTkdDQTdrd0ZIaGFxczNJMExHTnJKRnhkZlR4RWNNSW00b3ctamtkN1pheV9tQWJTN083Tnc?oc=5",
+"press": "메디칼타임즈",
+"date": "2025-07-11",
+"types": [
+"effect",
+"exag"
 ]
 },
 {
@@ -3862,6 +3888,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "“○○대상 수상”…허위 광고로 소비자 속인 병원들 적발",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TGZXVmRJYTBFOWd2d3E4NURtc2JIbXNOelZScEJ1N3d0RzlDc1BlNmdLVEhxNF90VXBmWU0zOWRJQ0RQZFdHWmNzQkJ6MThQX0hiNHhWV0Jobng0TTFDQThwalZXN2FycmhrV3hR0gFyQVVfeXFMTm5ZWnM1WGZMNHptUTl1TlpEbjdZOWpTYkFGQXMtM0JQNTljcHQ0Nnh0RGwwRUxsbGtDSXNJS0dxakxXaXl3QUlBNlRES3RvREpPR3EtNVFYTHpFMVpaakYwWFhLSE0yWEhmWUFOVE1nX2F3?oc=5",
+"press": "경인종합일보",
+"date": "2025-05-15",
+"types": [
+"exag"
+]
+},
+{
 "title": "생성형 AI콘텐츠로 안과 병원 광고하는 시대 (ft. 눈깔괴물) - 자유게시판 - 커뮤니티",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QbUM2QXpWQ2pMWE1BYlhyblo3TU1VbTJFREUtS2hMd2YzNmxyUkQtZkZ2a2hvRTNqQk5yWTRKVmZfS3AwY3dxOGNsM0Z2NHdXZml3?oc=5",
 "press": "아이보스",
@@ -3924,6 +3959,15 @@ window.NEWS_AUTO = [
 "press": "의협신문",
 "date": "2025-04-11",
 "types": []
+},
+{
+"title": "체험단 모집 의료광고, 뭐가 문제가 되나?",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DMHJvZG05NXhsRktQb1NhaVc4SHI0TlM4aWR3NmZ5bjZBMHRiWjZxVGJRMnhBdlM4QXdDZWE3UXA3NGlaUkhGekFQek1sZzBvb1h4SENoNzZHRTRKdkhvUXA1MGpqSWg2QTFDRVlDZ3VjUDQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2025-04-07",
+"types": [
+"effect"
+]
 },
 {
 "title": "[단독] “비밀댓글 남겨주세요” 수상한 피부과 블로그 후기...불법의료광고 의혹",
@@ -4638,6 +4682,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "\"비급여 할인해줍니다\"…불법의료광고 366건 적발",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oOTFnajJJLW9VRGRSVnJMVFByNWxaRmQ3c2FCWm1TRWY3QzJ2RmZjbmY2dGdvR0VLaEZnVURiOUlST0swQ1Z3UXVoX0JpX1RuZXhYQ0xhWEE4eFVXdXdqc1E3VnhrZXRkWjJkLUp6ekVDYzg?oc=5",
+"press": "메디칼타임즈",
+"date": "2024-03-11",
+"types": [
+"lure"
+]
+},
+{
 "title": "불법의료광고, 가짜 경험담이 31%로 가장 많아",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvMUgyUUtHTnpzaXZxblJHanJqcjB4ckZQbTd1Qnl2ZC1obVpOTGptQnNrTWE4X2Q1TkFFbGIwS0RPNFExZE4wVVdFUWpNdGZOUVYwZmhn?oc=5",
 "press": "중앙일보",
@@ -4811,6 +4864,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "소아 뇌전증 완치?…소청과醫 \"광고 한의사 면허취소 요청할 것\"",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2eFdRTk1WVVRqdW4zODJkY1N0WjFCTFJQU3djeFM2LUFsYV85dWNYNC1VWGJ2ZUJBZFdsOVVYSzQxbVlhNzI2amtBR1drY3RxYm82SkpmaEpVM0RaTUkwZEJxeFNtRHZySFE5LWNSb0Vvdw?oc=5",
+"press": "코리아헬스로그",
+"date": "2023-12-21",
+"types": [
+"effect"
+]
+},
+{
 "title": "치협 의료광고심의위, 불법의료광고 치과 ‘철퇴’",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bVlSRkoxX2R4MlhHVDRkRzVBYzhxSGVKWHZTVmhqWkI5c3ZPLWV3NlhjdFg4SnIxTUpCWXl0R1RNM09RWVBEZDlXOEFCbzhJQTk4Ukc5ck50ek52Z3g1N0FpTQ?oc=5",
 "press": "치의신보",
@@ -4955,6 +5017,16 @@ window.NEWS_AUTO = [
 "date": "2023-12-11",
 "types": [
 "exag"
+]
+},
+{
+"title": "유튜브·블로그 통한 환자후기·비용할인 의료광고 주의보",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzbUk1cjlONWJvWW1DT04zX3dwSjE5UklheWFnVElRb3lIVmF3SHJsUGI1aW9XSXZ3UVgyeWkybm15M1VBVnlQaG42eERDT2dONFd1TkV4WThwUUtkNUpLclR2bjFmaTdVN25wRkN3QXRRQQ?oc=5",
+"press": "메디칼타임즈",
+"date": "2023-12-11",
+"types": [
+"effect",
+"lure"
 ]
 },
 {
@@ -5956,6 +6028,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "DB손보, 백내장 수술 허위·과장광고 43개 병원 신고",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3VzVKTDRMejAzaWR2Y0VfNWQ5S2dIdkpmaDZvQXZydDF0d1dfVkdBRXgwbnZ1YmdsWlRVQV8yQ2JUeDViMzE0Wm5qc0R0N1VHSDlROTJiYWJqRGZRMTZISWpJU2V2YXozcUxDUNIBcEFVX3lxTE5JT3lFbGFHMVQ1N0plcWwzVVdiMXhGeXd3OElPaURWTVVMWGpBdVBJRkh0UVVQaEd6X3RTZXl2LVM4STIwMjBQQVZ2UnpYdHJpb0pzaHlrRUFoX3ZWXzdxY3hzeVFoWmtaVURPc0N1Z3k?oc=5",
+"press": "DFT 대한금융신문",
+"date": "2021-12-13",
+"types": [
+"exag"
+]
+},
+{
 "title": "로완 치매 디지털치료제 상용화?…복지부 \"의료법 위반 허위 의료광고\"",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kN21YZlBhRDBnTXFBWXJqaWwwTG5kc3pjY3B3aGQzdWVka3d5ZjhWUVhCV0szMW5VcXczOGhvVVNFSE8xWHJxd255N3lXMHlCZ3ByMA?oc=5",
 "press": "MEDI:GATE NEWS",
@@ -5982,6 +6063,13 @@ window.NEWS_AUTO = [
 "title": "“연예인 의료광고의 막대한 광고비 결국 환자와 국민 몫”",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GZE5zQ3ZPRVhHOWN3bFFDVmdtMEZ0MEM3ejFHbFN1NUVad0NyUklxOTNqci1jZnFabDBfaGV6T0VHZU93MUl5ZF95X2dNMDRhcjRnZHNWUlU1dlJDdVJ0Z3lOSWtoTzdianViblBIQ1DSAXRBVV95cUxOVWlNeWFFT0lfUDBYSmNQLXhsMEFMSkY1MWFBcU02WVdYUGIteUZHdlRqa3JXSzBMZnZsd0g4UkE2TncwRmpVMVN5dTNycHlqVTd6TWtqd2pkenUzcjZ2NXRHb0p6Ml93T1J4ZTlaT2ppUzZCZQ?oc=5",
 "press": "청년의사",
+"date": "2021-12-02",
+"types": []
+},
+{
+"title": "환자단체 \"의료광고에 연예인 등 유명인 출연 반대\"",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RaG5WUkxmZlVNeWpvR2dFVVpKUEkyelB1TzZUdnFvQWZ6VzVCWkhQcTgya3Y5a200UzlMam1qUzFHMGljR1RfZW1oek1BQWNlVkpBc20zNzlpc2FyZUx6QW9lVmFSZW9LQVN3SjdR?oc=5",
+"press": "라포르시안",
 "date": "2021-12-02",
 "types": []
 },
@@ -7368,6 +7456,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "[생각나눔] 유튜브는 되고 TV는 안되는 ‘성형 권하는 광고’",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcHM2VUtCeWJvdVlKZ191cHY4em96anlSOHJ6SlpseHZTX2FGZkt3QlhOOEdzUm5VMjBQZHNzdkxkWUpFakh3QTB3SUFlaGJ0MG9KSVlTbjJOQlFGZzhRNXlYNEJybjFBcEhZTTczT3BiRFFpNUJHVzNDWU9sN29ZbXN6SG5nbjJwVHpqXw?oc=5",
+"press": "서울신문",
+"date": "2019-02-07",
+"types": []
+},
+{
 "title": "'파격·특별·공동구매 할인'…불법 의료광고 집중 점검",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMYkY0RndEQmdtUlluTHlGNUNsRzdHRUJQMWFLX1ZZUXNhNWRJRHlscVVBSnlfWTJIRkp2RldDS3dQYlB6anUtR2dlM1pYakE?oc=5",
 "press": "데일리팜",
@@ -7791,6 +7886,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Xdko0RTFBa0xUc2p3SzMyMVIxenFQdkJxVlN0RE9MbkNfUjBkb1RrdjZfOWk1ZEFzZS1KN04wWkZZNmZsY2hCZmtPeEVYTHdtYzRSLWN0OFRSYVZYQXlKdzNn?oc=5",
 "press": "메디포뉴스",
 "date": "2018-06-20",
+"types": [
+"title"
+]
+},
+{
+"title": "의료단체 등 민간주도 의료광고 사전심의 '부활'",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LUGpUaUhCeG5idnJBNUthaXlnTkxLcXlxMnNSLUFaNExicDFGMHBSQTBwRl84M2wtSkJ6M1RkMGpRU0Fja2Vtd3UwOG1YYkhMb0FwMHQybHhub2lmWmNldU44bF9qbDFKVTVBTnlGcjFXVFE?oc=5",
+"press": "메디칼타임즈",
+"date": "2018-05-31",
 "types": [
 "title"
 ]
@@ -8508,6 +8612,13 @@ window.NEWS_AUTO = [
 "types": [
 "exag"
 ]
+},
+{
+"title": "불법 의료광고 혐의 차움의원, 업무정치처분..차병원은 불법 제대혈제제 공급 확인",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2dlFFVnFIR2l2VU1BcHVtTFZkb1NNT1RlM0x3NlhlRHBXWE8ybjdxRklzclpLQjlKd3pReklVR1hGbE94RzZacTZuaENwdw?oc=5",
+"press": "전자신문",
+"date": "2016-12-27",
+"types": []
 },
 {
 "title": "\"'동반 할인·반값 보톡스' 불법 의료광고 주의하세요\"",
@@ -9520,6 +9631,15 @@ window.NEWS_AUTO = [
 "date": "2013-10-14",
 "types": [
 "title"
+]
+},
+{
+"title": "부작용 설명 없어 오인 가능한 광고 '의사면허정지처분' 합당",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xX2RnbDMybURvNm9wd0xVMUxwWkNhMzhUeEJWNEF1VUU0aUg3ajdONVk3TGNBelI0OUI3NFNUQlA2TGJZLWdyZ0x1ZkljbHVTM2hqTFZNaDktNEdfZk9lVlVxRmQ4b1R6aER0ag?oc=5",
+"press": "메디컬투데이",
+"date": "2013-08-28",
+"types": [
+"safety"
 ]
 },
 {
