@@ -1,9 +1,113 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "김해시, 의료광고 관련 접수 올해 656건으로 37.2% 증가에 의료기관 법령 준수 홍보 강화",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wdEozV1J3djBwSEJqTzc0ckxRNWRGRjJjcEpwdzFwQU00d0Z1bWhFSzZleUR6QmpGcVRwaGZOendFTXR6U3A1bU1sWGt3bFB1?oc=5",
+"press": "뉴스미터",
+"date": "2026-12-30",
+"types": []
+},
+{
+"title": "피부과마케팅, 조회수보다 심의가 먼저… 채희준 노아마케팅 대표",
+"url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8yTFdPMlFMX3NQR2JIRXdHaWFORHRyMkxzelh3bkUzU0E5aWRvY19xOElUb3V2YkFobkpOd1I3U1ZFR2M?oc=5",
+"press": "한국공공정책신문",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "제6기 1차 연도 전문병원 96개소 지정",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16TEJUdnItTmd4VDU0RUlFUHpfUWI5ZTFPRXg3eVBIMExpSzZqR1F3RzZJQUdKaGJOWENYZUNKZlk0ejA2Y3pWYzBucGI3TXZwemt1QjIzcTY3bnVOZ3NfcG9JUmY4ek45WGc?oc=5",
+"press": "병원신문",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "내년 전문병원 총 120곳… 14곳 진입·12곳 제외",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdU9xajVYTHJuYTNad3VVWU8zRHY0SnlTMmN0UlEtOThqWURLeGVCUDZ4SnFEaGdxOS1UVkt2akFiZ2ZUVVptSDVIQk5GS0QwaVliM0JBVkMwalU3TTdEeHg4SGdNOUlyZHZkU3JTd0RUSXUxOWNRSHZsZkVmV2M?oc=5",
+"press": "헬스조선",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "전문병원 96곳 지정…소아청소년과·관절 신규 진입 활발",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96Z0s2ZjdTNGRsSkNVRWlvT0R6SnpnLU1ja29rUkQ5bDZlUGVTbTZ5R1MzYzNjQzNxQWR0SF9jM1E2aFc4RVNFbXlhT2JaQXgzMUJRY3ZMNmRIS3REU1RWcXVZRnc?oc=5",
+"press": "서울경제TV",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "복지부, 18개 분야 전문병원 96곳 지정…14곳은 새로 합류",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzVTFaSXZJb0RkYTZWX3kwdXFrc3l0N0ZsYUdRMl9fYVNNSjFYY19xMkRLeXdKTUtVbGVEOUF3QkQ2TDM2cXBCVUgwWmFWUDVuaUtzeDV6aGFzUG1rWG83cTVCZlVxMnpfRlRsTXFR?oc=5",
+"press": "간호사신문",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "관절·안과·산부인과 등 전문병원 96곳 지정…전국 120곳 운영",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11ZE1zZzZUd25uR0dhSWhXYXp5ZnBjMVNBZlBvMXVILTJydWdPOEN5Z3k3NDJiM2hHODVlcFhqc19YYWFwMGIzUWZuekp4SlF6X3c?oc=5",
+"press": "뉴스1",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "복지부, 제6기 1차 연도 전문병원 96곳 지정…내년 120곳 운영",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xLTNLRDdHS3cwYzFGSzdsVGlGZGVjZk1OcjZ4ektMVk5jU0JCMnd3LXdqSk1BWlRYWHlmWTBJMHl4UHU4YUNCc0FTTS1BVGg4RzNUc2hsV05RUW9LeHIxemg4ZWU?oc=5",
+"press": "메디포뉴스",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "18개 분야 전문병원 96개소 지정",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lQU5RZFFISXpXSmp1em1fN2xXZ3hRWDVBN3RRZEF2SVN4VE1ieUo3dU1UUGZJT3N2czhaN294VTdsQVctSFZDY0taUkw0eWZIS1BJWUMwdS1QSkZPRWFlLXdoWlFPN1FrVWNJ?oc=5",
+"press": "재활뉴스",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "복지부, 전문병원 96곳 지정.. 내년 총 120곳 운영",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xaTlJN2N2Vi1tazFDOWZIYWxLVVNqM05tdE1zaXd6S2Fpa1JFVXZ2NzlQNlZTb0JKdXFBVDVmNjlHMUs0NXJsWE5QdE1QWUt1MlJxQi0wa25EUmZtUFpCcDFFbWVnSk1VRno0?oc=5",
+"press": "열린정책뉴스",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
+"title": "안과·산부인과 등 18개 분야 전문병원 96개소 지정",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51MkFSaEN4Yjg0SVh6cnladzlmRnlBcV9hR0M2Q0s1RW42LTg4RU8za3dYaGc1REdONk5UaWhwMURIdl96ZXZZMzZ4MGVScTNoMWIwNWpmUWNpZ1RwOUl5TtIBeEFVX3lxTFBJcWpsSTVmaTBxbGI3OFlmTzFsQVJVRDdlOXBGX2thRkVvU2l6bmgtbXhiX2c5bWczSXZLS1ltSXM4VWN5SUNaM21SWGpLckZEQXRHa05ZdDE0T0ZfTk9TbTRRQzljdlI0ajZNMkVKSkZCSF8ydmV5Zg?oc=5",
+"press": "뉴시스",
+"date": "2026-12-30",
+"types": [
+"title"
+]
+},
+{
 "title": "의료정보 글도 불법 의료광고? 의사 무혐의 사례",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00eUhqSGlGeklYWDZOTnJpd3RjUWZtZkRXQ0Zzc1BWTnJScXBHaEdjMmRxMkJkZVlNcW1MLUloTVRlUk9zZm4tbFR5bXhFcmM?oc=5",
 "press": "로톡",
+"date": "2026-12-29",
+"types": []
+},
+{
+"title": "'AI 가짜의사 금지법' 적용, 불법 광고 적발 사례 나왔다",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ma29kblIzYnFmTml6ZElDN2xrcER5Vl9kZDliSVp5TDFjTlVjRVV5SXBqbUxSci1YQ05JYnRRVEgyU3B1V3M0dml5SmlsR2RGa21Da1pBQjlfemJScUhNTm16cVhpVHg0Nm1taDlpTHBXUQ?oc=5",
+"press": "의협신문",
 "date": "2026-12-29",
 "types": []
 },
@@ -1068,6 +1172,15 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "불법 유통에 거짓 광고까지…식약처, 의료기기 부당광고 156건 적발",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JZG85akpXWWMyQXZTMV9hd3Q5Z2pXdmdobkFTdGtQUFVWcHo0Wk5iM2NudnJ5aW9GN1dUMTJaeWV0Qi1YR2VuR2tacUwtMlFRWUpfNmZIRWctZkZER1k4TThsS1ZoWW1NS0NV?oc=5",
+"press": "서울경제TV",
+"date": "2026-11-04",
+"types": [
+"exag"
+]
+},
+{
 "title": "사전심의 안받고 의료광고 블로그에 올린 성형외과 대표·직원 벌금형",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qZFFRWEVJLWc1LUNXcmFyUEw5U1Flc1dDd1ROcnZlM1RKRmE0LUVZOUpoOGI4QXVvV1NsVjk5MF95b25mWUQ0VV83YkY4U3lZRXh1R0FUMURJRUpXcGJtWtIBeEFVX3lxTE5qd0Q5UC1Pa0dkOEtCU1kzWUxubFFBMFhFSENLQXprbTdzTFB1TlBCSmlESWdGTERDSEc0Q1dYMFJSMHFudHNVYndnYzlJdjhmMXlpNTFlYXo5MTBobVF1TS0xYmI3c0JCZUo0aGZ2QzRvSVZKU0R1MA?oc=5",
 "press": "뉴시스",
@@ -1614,6 +1727,13 @@ window.NEWS_AUTO = [
 "title": "치협, ‘올바른 치과진료’ 대국민 캠페인 추진... 연합뉴스 자막광고·저수가 특위 등 추진",
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QWjBjTUZvSHc1aXVDdzNYNldwbTlad2V6WldlWGhLU0dpMFk0UXBPU19EcXdtellsVkttMG1PcEk3anlOb25JbmU2VDRobGs5OFVyalpNLTZJTWtFWXhFc3VPcXlFaHZYMmJXcDlR?oc=5",
 "press": "덴탈아카이브",
+"date": "2026-09-17",
+"types": []
+},
+{
+"title": "남인순의원, \"5 년동안 의료광고 위반 민원 실제 제재는 4.3% 뿐\"",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JVjhFdUtNLUJRLVUzeF9hWjNjdlVYeWRMSTRaMFh1dUhnX3F5c28zd1JJa0pSejBqU2xXVTZCUEVMV2VYdjlZUFg2NlEyM2JVSzhCUzdaUlpXdTlhLVVnbGFkUHlYekpEaURZ?oc=5",
+"press": "한국의약통신",
 "date": "2026-09-17",
 "types": []
 },
@@ -3509,6 +3629,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "B치과의원, 의료광고 위반 2차 과징금 부과 ‘취소’…중복 제재 불가",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40NFcwSWhmYlY1Z0tHOG51VGNHMHB6U1RVN3ppRDRUamNneExqZE1oYUtQbUQxTjVuX3k2eHhYZkJyWXdSZk5xeUY4cWRsUktmU2dseWV2YzNSdnptX0RUQVREWWNHV19FMWc?oc=5",
+"press": "의학신문",
+"date": "2025-08-04",
+"types": []
+},
+{
 "title": "제주보건소, 여름철 피부과·성형외과 온라인 불법 광고 집중 점검",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZTXFpWm02aVhqTlVGa2VaSmt1SzRBRjlWdkd2empRcGgyT1FjMTc4RmtQYnozdXItSkptOGhVMlpnS2RwWHI4emo4VEsxZTY4dGZabDRjRjI0VmpFUVJPYk1RbU16a3ZWVm5hMTRpNA?oc=5",
 "press": "제주도민일보",
@@ -5028,6 +5155,13 @@ window.NEWS_AUTO = [
 "effect",
 "lure"
 ]
+},
+{
+"title": "SNS 바이럴 등 불법의료광고 집중 단속",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fa18yQWE5Vmx2XzNGbGhEMmlHVHM2cGoxMEE5cFpVakhza1RfZU92OHRtTkdsT1lJTlM3ZXYxTlE1SEdpTldPcmFPTVNTNmh1YUsxWDBJWVVzZU9vVTFMdUVxVHJBQVk2SkdMbw?oc=5",
+"press": "건치신문",
+"date": "2023-12-11",
+"types": []
 },
 {
 "title": "병원 이용 후기, 온라인에 자유롭게 게시 가능",
@@ -7634,6 +7768,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "\"병원내 '전문약' 광고 일반이 쉽게 볼수 있다면 법위반",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HZG9KdUdQdkxMaU5BcW1tUVdjYzhza2M0ZGlQbDhEQWIyaEtnVE9wa1JrVFFXbGFma3RpZlVMZ01mbVJnY0x6dFd5OVdUdXNOd0RxSUpRcG9UZw?oc=5",
+"press": "사이언스엠디뉴스",
+"date": "2018-10-19",
+"types": []
+},
+{
 "title": "병원 내 비치하면 OK? 자유롭지 않은 전문약 광고",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NT1A2TGNxbFJkUVhmamVyOTJTQ1Vod1hXRDBuZERoQXFTclNtLVc4SUw5Rk1VSUM0Ylo5eHZsdV9VbUFVdVNhbVBhZ3lPdlZkeUdTeVM3NGo3d0diU3M2VV9UU1dRWDUwUTlN?oc=5",
 "press": "메디파나뉴스",
@@ -7678,6 +7819,16 @@ window.NEWS_AUTO = [
 "press": "한의신문",
 "date": "2018-09-13",
 "types": [
+"title"
+]
+},
+{
+"title": "목포 A병원 '복지부 인증 의료센터' 수년간 허위광고",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OaVBDLWkyNG9oeFB5elBHMWJVbkd3RHNkeXM0eldiekJHX20tNXlhNmpmVHhnVEpGVUhTdy1sZ2NKOXZtXzhtdXViNVZLVFA0b3BCcm0wQnZmazhJMzVkTzNlaWkxUlJESS1R0gFrQVVfeXFMTk5pUEMtaTI0b2h4UHl6UEcxYlVuR3dEc2R5czR6V2J6QkdfbS01eWE2amZUeGdUSkZVSFN3LWxnY0o5dm1fOG11dWI1VktUUDRvcEJybTBCdmZrOEkzNWRPM2VpaTFSUkRJLVE?oc=5",
+"press": "시민일보",
+"date": "2018-08-20",
+"types": [
+"exag",
 "title"
 ]
 },
@@ -10251,6 +10402,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "의료법 위반 의료광고시 자격·업무정지 > 뉴스",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYm5IMUJpODBfOHQ1T01jMmdnYmR4NWozZHhBUHVyUzRIaGIwSEd6WHRaTWV6SHV3UWZILV94ODUzR0hvejJQcFdDRXlnZWtncDZCUUhabE9NNzhwME41Z1REdE9aNDZOYUI1QmhLQjhKUU5QbHFzQUtxZE81X3pNU1VSN1d0Q05zLTM1RlhCRlgzaXZGeFVqYmFuNWVhOERFdHB4TFVEQjZWME9VNllaU25aalRfZU1jWHlwLThocWxuaHVLUG1GYng1ZDdUb1pTNldRa0dVd3ZrZk1HZWU3bzdOeXctYllNeDB4UllGYUp2ZU0?oc=5",
+"press": "한의신문",
+"date": "2007-06-15",
+"types": [
+"title"
+]
+},
+{
 "title": "의료광고, 믿고 병원 선택할 수 있나",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qQmxTd3dHYmdSSGk1c3Rsa2RQdjdGeUZLVGFSQUlya2xua1lpY2cyanE5R0ozYklrSGFRVEU4dDNReGdTNjBfS1pkeXZVc01Memd5N3JHTVJBc1Q4VmFJTVJCdXk1c3l4dTk4?oc=5",
 "press": "메디컬투데이",
@@ -10279,6 +10439,17 @@ window.NEWS_AUTO = [
 "press": "후생신보",
 "date": "2007-04-16",
 "types": []
+},
+{
+"title": "무료체험방 의료기기 거짓광고 주의하세요",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqOUZzUzRhTE5MMmIyVGgzeGZtX3F3R3ZYaWl0T19SS1NJU1pwRTEtalR6Y2ZJalpRT0p4ZjhXZjRLcXlQZzNXM3pMWW5tdC1ScmlxeUlzdDVRUUVPeWgtczFuOU5VbUtu?oc=5",
+"press": "병원신문",
+"date": "2007-04-10",
+"types": [
+"effect",
+"exag",
+"lure"
+]
 },
 {
 "title": "의료광고 사전심의 시행",
