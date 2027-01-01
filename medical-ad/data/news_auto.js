@@ -1,6 +1,15 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "전문병원 96곳 지정···관절 24곳 최다, 심장·유방 등은 1곳씩",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96UFhxUmFSVUw5RHF6SDZMUEt5RHJPem01TzFWRV9LQ2NTSnExZ29HUGt5NUZGdUlaNzRlZFJyXzlYSUJNVE45MUx2T1dTNUxaOG5KSGV6YW0xUjRtOEZJVGhCdzZWQ1BGVmfSAW5BVV95cUxNU3RaQXoyeFBhTEg5OG15YUoyVkV5QkVpNFJlalk3bk43Q0piTnRqSGVaWlptRm13ZEZ6b2xheWl4bUZqSVdUdGlVV21IaDF0eXN5LXZoZjdGNk9fcDlNOXVyRlJ4X1VMbG93N29ldw?oc=5",
+"press": "더메디컬",
+"date": "2026-12-31",
+"types": [
+"title"
+]
+},
+{
 "title": "김해시, 의료광고 관련 접수 올해 656건으로 37.2% 증가에 의료기관 법령 준수 홍보 강화",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wdEozV1J3djBwSEJqTzc0ckxRNWRGRjJjcEpwdzFwQU00d0Z1bWhFSzZleUR6QmpGcVRwaGZOendFTXR6U3A1bU1sWGt3bFB1?oc=5",
 "press": "뉴스미터",
@@ -1599,6 +1608,15 @@ window.NEWS_AUTO = [
 "press": "연합뉴스TV",
 "date": "2026-09-27",
 "types": []
+},
+{
+"title": "병원명 없는 ‘최저가’ 광고…환자 알선 논란",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aNUkwakZuQkR6NXM1YmNNNC1URG9BLUg0RFQ4QzRQc1NKckN5WExFdzEzR1Q3RnZHWmRTRXFCc29fSjdZbk5lMzR0UWZLd0czSm0tTHExQWlNVzA?oc=5",
+"press": "KBS 뉴스",
+"date": "2026-09-25",
+"types": [
+"lure"
+]
 },
 {
 "title": "5년 간 의료광고 위반 제재율 단 4.3%",
@@ -5924,6 +5942,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "못 믿을 의료광고, 인플루언서 치료경험담 등 의료법 위반 무더기 적발",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESnRUVThuaFpDRzFkcmZvLXJ3N2tMQ1pXeHNWUVZFV0FPSUZoUlI5V2tyLThwQXQ4STBaeUo0NFdWWnZ0TFluR2V5VjNtOEo0SldoUS1WdjJfV3hLVmNGNDR1cW03anVzQ09fY3NCRlNHQdIBckFVX3lxTE9ESnRUVThuaFpDRzFkcmZvLXJ3N2tMQ1pXeHNWUVZFV0FPSUZoUlI5V2tyLThwQXQ4STBaeUo0NFdWWnZ0TFluR2V5VjNtOEo0SldoUS1WdjJfV3hLVmNGNDR1cW03anVzQ09fY3NCRlNHQQ?oc=5",
+"press": "일요주간",
+"date": "2022-04-19",
+"types": [
+"effect"
+]
+},
+{
 "title": "\"그 병원 좋더라\" 치료후기, 알고보니 뒷돈… 불법의료광고 286건 적발",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BSTJVNVNFZU82cTNBVlduWXk3c3pCQUhkMmU5TWt0T3NMbEJDMkdneWhWa0VRNGpBQ2ZDRXptZXlPT0cxaEtCa1JGU1NXNUFHX3hLOF83U1RPbjBQYk1QM0syOUxfdV8xZzJJRQ?oc=5",
 "press": "복지타임즈",
@@ -7266,6 +7293,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "인스타그램·유튜브·페이스북 등 온라인 의료광고, 위법 의심건 多…사전 심의 강화해야",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aeU12bDZmUy1KOHZxTVFRZ1BBSTd2LWhqMzBFYTQxSURJTkVuN3BtU3I3M3NFalZjTm1JYWJoYnB0NUZYMjV1YUZKV0U5MV9mMUNxVFBIN3dFM1lGcmszajJUd2t2RzlhUHlOUGJBZw?oc=5",
+"press": "시사포커스",
+"date": "2019-09-23",
+"types": [
+"title"
+]
+},
+{
 "title": "의협 의료광고사전심의 부활 1년 개선방안 모색",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PZ2tZeWFHZHR2cXQ0dmcwbUY5Snc3TVFUdmpYenU3WU44Mk1ONFFtV2FoY0UxY2hPanljbEY0NTVjOHVMOUJqX2VRV3hPQ2ZYNGMyNnNaTjl6YzhRYmlPNTJ3M3RzY0lu?oc=5",
 "press": "치의신보",
@@ -7657,6 +7693,13 @@ window.NEWS_AUTO = [
 "types": []
 },
 {
+"title": "저수가 의료광고 찾아 삼만리",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qbVRaQVZfa2ExWlNNc2RoSEtYeVI1QlBzbXZBMEZzOXNyQkU4TmVWSHM3MDNHM3lUdllqWnV4T0JiNWZ1TW5SQWs0d24zNUhuQ0Q3bzFSVTA0LWhCX3BzX3ZZb0hUUzZf?oc=5",
+"press": "치의신보",
+"date": "2018-12-06",
+"types": []
+},
+{
 "title": "제천 명지병원 내년도 달력에 과장 광고 논란",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wXzFKYWhKLUZoa0JqdGtqUms0N1c0X0Jfc2ZpZnlyQVk2TmVxa2lWLU9qYmRfWG1obEFaNWJGcEoxSnE1d3UwZXJmU1JaZXBEbDlkOS0xamxQQ1B5T0tKZE9oRy1GWXcwTUE?oc=5",
 "press": "동양일보",
@@ -7885,6 +7928,15 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vT0Y2bkxYN3NvZU9zSWp1TU5feXVlSVlNa1dhQXFUUVhvNG55MWFKbmp3azVmNTdlQ3QzaFJjX0pna0tzQXlpWG9pVlZnS2owamZFZnhpSGpOcmVjVkt3QzhhcGxXcW9DSjF1MHd6TnVRd3c?oc=5",
 "press": "메디칼타임즈",
 "date": "2018-08-01",
+"types": [
+"title"
+]
+},
+{
+"title": "'암병원' 명칭 사용 놓고 종합병원-보건소 갈등",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9abDVRQkE5a1kzckJTa05VcTB2VjF6cGEzSjV4Zm1FdXZ6czYyYmNSU0lKdGJCY0pXQmczckg5WXM5VXp2aDVqSmFWZExoSGxtc0RaajlQQ3VWWVFhOVN2RVdYSGM?oc=5",
+"press": "베타뉴스",
+"date": "2018-07-31",
 "types": [
 "title"
 ]
@@ -8605,6 +8657,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "가짜 성형후기 광고 강남 성형외과 무더기 적발",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzVExTa1F5bHN1SEFxMjlpVzB6UFl5U3pFN0Rzc1VQQ2xvMjZmdktROURQT0lsa1VsZGpSYk9NWjcxbVhSM3Y4ZmZWcFdyem5ROHJRVmlUc9IBV0FVX3lxTFBzVExTa1F5bHN1SEFxMjlpVzB6UFl5U3pFN0Rzc1VQQ2xvMjZmdktROURQT0lsa1VsZGpSYk9NWjcxbVhSM3Y4ZmZWcFdyem5ROHJRVmlUcw?oc=5",
+"press": "세계일보",
+"date": "2017-05-30",
+"types": [
+"effect"
+]
+},
+{
 "title": "위헌판결 의료광고 사전심의 어떻게 되나",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jU253SU10WmZwZDVaZ3BuTkRrR2hPWUl2Vkk5OGlZM3dWMmtLLXpPelpkX1p0cm03OUpPaEMxR1FkRE10WFIyUXBQRWFxQmpwSVd6djMwdE5MbW5lZHR4aFljUVNPbTFvQUd6TU9BNUM?oc=5",
 "press": "헬스포커스뉴스",
@@ -8627,6 +8688,15 @@ window.NEWS_AUTO = [
 "date": "2017-05-08",
 "types": [
 "title"
+]
+},
+{
+"title": "연휴 성형 북적, 허위 광고 조심",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMDdmY2MyOXN6Y2t5eFppSDV6RWF0Ujd2MXJKUDd2aUlSTUVfc0NmTDhFblp6TGRnY21veGRtLVpleFk3Q0VtS0Q0Q1NWenNub3U4ajliWmdkYkk?oc=5",
+"press": "KBS 뉴스",
+"date": "2017-05-04",
+"types": [
+"exag"
 ]
 },
 {
