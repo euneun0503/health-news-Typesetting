@@ -1,6 +1,22 @@
 /* 자동 생성: collector/collect_news.py — 직접 수정하지 마세요 */
 window.NEWS_AUTO = [
 {
+"title": "[신년기획] 불법 의료광고, ‘초저수가’에 가려진 은밀한 덫",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjU1drdVVXcnRsNUUyZG04enhDdklvdTZjb20yQkhtdG9iQ2VxQzBscXRlb2xQcnNjb3BtUUUyenhYeldoVFVlVzBKM2hCVXdNVW12a1JDaTVDV24walIwUllGcU9RQQ?oc=5",
+"press": "치과신문",
+"date": "2027-01-01",
+"types": []
+},
+{
+"title": "복지부 지정 부산 지역 관절·척추 전문병원은 어디?",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XZW01ZmFvVlBNR0dELWgycTJKU2hmQ1FhQVRJNklkYlFPOHUyU0pHVjNPdkljTS0yMEg3WG5tUFI1V08wc2MwbHFjYU84cll2NWRhaHhoOGpRaUlLQWcyNDktcnAzenVlTTY3dHpveFdmQ1JrUlJOX0hPa04?oc=5",
+"press": "부산일보",
+"date": "2027-01-01",
+"types": [
+"title"
+]
+},
+{
 "title": "전문병원 96곳 지정···관절 24곳 최다, 심장·유방 등은 1곳씩",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96UFhxUmFSVUw5RHF6SDZMUEt5RHJPem01TzFWRV9LQ2NTSnExZ29HUGt5NUZGdUlaNzRlZFJyXzlYSUJNVE45MUx2T1dTNUxaOG5KSGV6YW0xUjRtOEZJVGhCdzZWQ1BGVmfSAW5BVV95cUxNU3RaQXoyeFBhTEg5OG15YUoyVkV5QkVpNFJlalk3bk43Q0piTnRqSGVaWlptRm13ZEZ6b2xheWl4bUZqSVdUdGlVV21IaDF0eXN5LXZoZjdGNk9fcDlNOXVyRlJ4X1VMbG93N29ldw?oc=5",
 "press": "더메디컬",
@@ -2202,6 +2218,13 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "병원-음식점 등 칭찬 리뷰, 광고업체 작품이었다",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tOEtLZDVvYi12c3RzNlVrQ3pvWWtOOTVXWlI3RVNZdWxNcnQ4R19ZME9CYUt4bVd1b2FhaUJGMThlT0ZsWXlld1BrRVRqcVB4blpuVGNVT2VHbGgxT3RQMHBIRzFtWmNBRURMXzZGWUZITV9MQkHSAWZBVV95cUxOM1JJRFB2ZXdxWXJGY0ZTVE91VnFDR19kemZDMjE5dUViRUh3ODdLQ3JSRTQzanNDU1hfNU0xNGtkcXRhZERzUGstZkRrU20zbC1haVdRYXk2Smp2TnVicE5wOTVfX1E?oc=5",
+"press": "동아일보",
+"date": "2026-07-20",
+"types": []
+},
+{
 "title": "환자 유인·알선│8억 원대 의료법 위반, 면허 유지",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJQncwWUo0WE8wUDhRTXlLemM4X2w0ZkdJY0tvU3kwaGYyLWJUSUZEU1ZUQWRJLTRpbmdwdk5EOFhITVEyQ3A2NklsempfR3c?oc=5",
 "press": "로톡",
@@ -2973,6 +2996,13 @@ window.NEWS_AUTO = [
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NX1FtSzEwcm05Q282QWx6SUdCNzdLYWxTODNiVGw3NG5PWlJicWZRaVJYdlllTDJQTi1FVlpNaEtIODVRMDBta19TWGxOaHp1M25uWWlPNU9EY25odnBfQjZRYw?oc=5",
 "press": "데일리메디",
 "date": "2026-05-19",
+"types": []
+},
+{
+"title": "디지티모빌리티-수월한방병원, ‘모빌리티 광고 플랫폼’ 연계 업무협약 체결",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGRVlOZGJGUXRQaEtsQnRVRlZMV2xDZGo4anlOOFhBVVpLR01vbklZNnRxN2x4WDJUenJhbk8wZE5vcTk4VlVfT3BsLWlNY3h5dEtnWHBHekd4VThfWi1MOTNCdG04azFjc3JvVQ?oc=5",
+"press": "경상일보",
+"date": "2026-05-07",
 "types": []
 },
 {
@@ -6198,6 +6228,15 @@ window.NEWS_AUTO = [
 ]
 },
 {
+"title": "DB손해보험 \"백내장 수술 허위·과장 광고 낸 43개 병원 신고\"",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmg5UkV4ME41OV85bEFiMGItWlNXSVVIMktTMDVwRUJtNzdOVGk4T0hqQ1NJeld5R2E0WHFQamFFMVVCbVdjRjlLQ3VnelBBdVlRbi1JbEhfM21fWU44TnNYZ3VQTWJ6a1U4dDlGSE8xdkV2ekRQemp0UGRXZVRCWEplSlZET28xUTY1dFFB?oc=5",
+"press": "조선일보",
+"date": "2021-12-13",
+"types": [
+"exag"
+]
+},
+{
 "title": "로완 치매 디지털치료제 상용화?…복지부 \"의료법 위반 허위 의료광고\"",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kN21YZlBhRDBnTXFBWXJqaWwwTG5kc3pjY3B3aGQzdWVka3d5ZjhWUVhCV0szMW5VcXczOGhvVVNFSE8xWHJxd255N3lXMHlCZ3ByMA?oc=5",
 "press": "MEDI:GATE NEWS",
@@ -6665,6 +6704,13 @@ window.NEWS_AUTO = [
 "title": "의료법 위반 광고모니터링 3864건 중 처벌 348건… 10% 채 안 돼",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50dTZRcnF0R1g3aUEtemtKejJNNHpCSXdQWFQ2N2pUT1d2cmZWWEJtZ1dtOTQzRXlISkZ2QVVteEx4aXNtcEY4OW5rT3pnQUJoa3hWby13WVB4VFpVS0ZCSHFzcw?oc=5",
 "press": "쿠키뉴스",
+"date": "2020-09-18",
+"types": []
+},
+{
+"title": "\"정부 불법 의료광고 적발하고도 제제 않고 무더기 방치\"",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01REVLaVU5NlFhZnBQaGtPc3JBamViNXd1eTU4MHRuSHFUQUJVTmctQXY4VXJCR2UySGlqMktrRDNEY2FrZVN4and1c0d0bVp2VHVIYnFKUmx2QllIYVpqVWxobHRmZE1wb2pqNWhzTQ?oc=5",
+"press": "뉴스더보이스헬스케어",
 "date": "2020-09-18",
 "types": []
 },
@@ -7656,6 +7702,13 @@ window.NEWS_AUTO = [
 "types": [
 "title"
 ]
+},
+{
+"title": "보건소, 불법 의료광고 90% 행정지도로 ‘면죄부’",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQWR4ZmJPQ1VlTXR2UGRScTFnU2E0RWVTUFhwV1BTSl9OeEhxc1cxeEwtWEg4VzZQYWE0Y0JsV2c4WWFxZVdTMHkycEstdmFqNmNjbUZwQTR2T2V6a2ZZa0VjRHVLRzlY?oc=5",
+"press": "치과신문",
+"date": "2019-01-04",
+"types": []
 },
 {
 "title": "보건소 솜방망이 행정지도에 '불법 의료광고' 기승",
@@ -9676,6 +9729,15 @@ window.NEWS_AUTO = [
 "press": "치의신보",
 "date": "2014-07-25",
 "types": []
+},
+{
+"title": "허위과장광고 혐의로 고발된 A한방병원 재차 고발",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbDhNeXdBclI1dkpuNlUzcF9wd1M2VDh4NDNUS2dkYjl4Rl9CWmZZY1plSDZ4ZmxudlhqSWcyNkpPSU1zOHZHSVVoZy1pazczbS1hTlFIUXdIMW5fQ05BZW9odjNuWEJUdk0yXzA4aVpGNFh1X0NDbWpKczdWbXNXaE5tOG1FN1RORTMzcEJEREg5dEswdVBhZXB4WFBfMlRrN0NKSEM1c1hsRHgwcV9BUVZEOUNJb09tNllPZUlkNVVyVVE?oc=5",
+"press": "식약일보",
+"date": "2014-07-17",
+"types": [
+"exag"
+]
 },
 {
 "title": "연세의료원, 암병원 불법 명칭 광고‘논란’",
